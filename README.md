@@ -24,6 +24,7 @@ Upload the contents of `dist/` to any static host, such as Netlify, Vercel, Clou
 
 - Pages are served as `.html` files, for example `/services/crm-solutions.html`. Hosts that offer "pretty URLs" can drop the extension.
 - `dist/404.html` is the not-found page. Most static hosts pick it up automatically.
+- Vercel: `vercel.json` sets the build command to `npm run build` and the output folder to `dist`. Without that file, Vercel serves `public/`, which has no `index.html`, and every page returns 404. On other hosts, set the build command to `npm run build` and the publish/output folder to `dist`.
 - Canonical URLs, Open Graph tags and the sitemap use `https://sarirait.com`. If the domain changes, edit `SITE_URL` in `src/data/site.mjs` and rebuild.
 
 ## Editing content
