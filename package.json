@@ -1,0 +1,16 @@
+{
+  "name": "sarira-it-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sarira iT agency website: static multi-page site generated from data + templates",
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "images": "node src/tools/images.mjs",
+    "serve": "node src/tools/serve.mjs",
+    "dev": "node src/build.mjs && node src/tools/serve.mjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.2"
+  }
+}

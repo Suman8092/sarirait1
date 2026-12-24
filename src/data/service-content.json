@@ -1,0 +1,2092 @@
+{
+ "website-design": {
+  "slug": "website-design",
+  "title": "Website Design",
+  "tagline": "Bespoke, high-performance web architecture, responsive UI/UX engineering, and conversion-optimized websites built for blistering speed, accessibility, and search dominance.",
+  "offerings": [
+   {
+    "name": "Corporate & Enterprise Business Websites",
+    "desc": "Comprehensive multi-page digital flagships built to establish enterprise credibility, communicate corporate governance, and drive commercial inquiries.",
+    "includes": "Headless or native CMS architecture (WordPress, Next.js), WCAG 2.1 AA accessibility, dynamic career boards, investor relations portals, and multi-language support.",
+    "bestFor": "Mid-market to Fortune 500 corporations, consulting firms, manufacturing enterprises, and professional services networks.",
+    "meta": []
+   },
+   {
+    "name": "High-Converting Lead Generation & Landing Pages",
+    "desc": "Single-minded, hyper-focused web pages engineered to convert paid or organic traffic into verified phone calls, form submissions, or demo requests.",
+    "includes": "Sub-1-second load speed, A/B testing framework readiness, integrated CRM webhooks, sticky mobile call-to-actions, and exit-intent capture modals.",
+    "bestFor": "Google Ads campaigns, product feature launches, webinars, downloadable whitepaper funnels, and seasonal promotional promotions.",
+    "meta": []
+   },
+   {
+    "name": "Portfolio & Creative Agency Showcase Websites",
+    "desc": "Visually immersive digital showrooms designed to display creative work, architectural projects, photography, or case studies with fluid animations.",
+    "includes": "Smooth page transitions, interactive project filter grids, video case study embeds, high-resolution lazy loading, and dark/light mode toggles.",
+    "bestFor": "Architectural studios, interior designers, commercial photographers, creative agencies, and luxury bespoke artisans.",
+    "meta": []
+   },
+   {
+    "name": "Service-Oriented Practice & Clinic Websites",
+    "desc": "Specialized websites for local practices, clinics, law firms, and accountants that combine deep subject-matter authority with seamless appointment booking.",
+    "includes": "Integrated appointment booking engines (Calendly/Acuity), localized Schema.org structured data, practitioner bio directories, and patient inquiry workflows.",
+    "bestFor": "Medical and dental practices, legal partnerships, chartered accounting firms, wellness clinics, and specialized engineering consultancies.",
+    "meta": []
+   },
+   {
+    "name": "Editorial, Blog & Digital Publishing Platforms",
+    "desc": "High-capacity content publishing hubs designed for news organizations, industry blogs, and brand publishers with categorized archives and reader engagement tools.",
+    "includes": "Optimized Core Web Vitals, AMP or PWA capabilities, rich snippet schema for Google Discover/News, monetization ad slots, and social sharing hooks.",
+    "bestFor": "Industry think-tanks, tech blogs, digital magazines, corporate thought leadership publications, and content-driven affiliate platforms.",
+    "meta": []
+   },
+   {
+    "name": "Interactive Directory & Membership Portals",
+    "desc": "Data-rich web platforms featuring user authentication, directory search filters, member profiles, gated content tiers, and member community interaction.",
+    "includes": "Faceted search with geolocation, user dashboard and listing submission tools, Stripe subscription integration, and role-based access control (RBAC).",
+    "bestFor": "Trade association directories, localized business finders, gated educational communities, and member-only research resource hubs.",
+    "meta": []
+   }
+  ],
+  "process": [
+   {
+    "title": "UX Architecture & Wireframe Prototyping",
+    "desc": "We map site architectures, user journey funnels, content models, and wireframes to validate hierarchy and interaction flows before visual styling."
+   },
+   {
+    "title": "High-Fidelity UI Design & Design Systems",
+    "desc": "Our designers craft bespoke high-fidelity responsive page mockups in Figma, developing tailored typography, iconography, and interactive state animations."
+   },
+   {
+    "title": "Clean Standards-Compliant Frontend Code",
+    "desc": "We build fast, accessible semantic HTML, CSS, and JavaScript, integrating CMS backends, form pipelines, and third-party CRM hooks."
+   },
+   {
+    "title": "QA Testing, Speed Optimization & Deployment",
+    "desc": "We execute rigorous cross-browser testing across Chrome, Safari, Edge, mobile devices, and audit for 90+ Core Web Vitals prior to seamless production rollout."
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How long does a bespoke corporate website design and build take?",
+    "a": "A custom corporate website typically takes between 4 to 8 weeks depending on the page count, custom functionality, and third-party integrations required. This allows adequate time for UX wireframing, high-fidelity UI design rounds, responsive engineering, and rigorous multi-device QA testing."
+   },
+   {
+    "q": "Will our team be able to edit text, images, and publish new pages easily?",
+    "a": "Yes. We configure user-friendly, modular content editing environments where your marketing team can update copy, swap imagery, publish blog posts, and create new landing pages easily without touching code or risking layout breakage."
+   },
+   {
+    "q": "How do you guarantee that the website loads quickly on mobile connections?",
+    "a": "We enforce strict performance budgets: utilizing next-gen image formats (WebP/AVIF) with lazy-loading, minified CSS/JS scripts, zero bloated third-party dependencies, efficient browser caching, and responsive fluid typography that renders instantly on 4G and 5G mobile networks."
+   },
+   {
+    "q": "Is on-page SEO included in the website design process?",
+    "a": "Yes. Every website is built on an immaculate technical SEO foundation, including clean semantic HTML heading structures (H1, H2, H3), schema markup, fast server response times, optimized meta titles and descriptions, automatic XML sitemaps, and search engine console verification."
+   },
+   {
+    "q": "Can you integrate our existing CRM and marketing automation software?",
+    "a": "Absolutely. We seamlessly connect web forms, booking calendars, and newsletter subscriptions directly into your preferred CRM (such as HubSpot, Salesforce, Zoho, ActiveCampaign, or Mailchimp) with custom field mapping and automated notification pipelines."
+   },
+   {
+    "q": "What happens after the website launches? Do you provide maintenance and hosting support?",
+    "a": "We provide 30 days of complimentary post-launch warranty support to resolve any unforeseen issues. Furthermore, we offer comprehensive monthly care plans covering managed cloud hosting, security monitoring, regular CMS/plugin updates, automated daily backups, and ongoing technical enhancements."
+   }
+  ],
+  "extra": [
+   "PURPOSE-BUILT ARCHETYPE: DUAL-VIEWPORT RESPONSIVE BROWSER CANVAS",
+   "### Specialized Offerings & Service Framework",
+   "Enterprise Ready • SLA Guaranteed",
+   "https://sarirait.com/website-design",
+   "⚡ Ultra Responsive Preview",
+   "🖥 Desktop Viewport",
+   "📱 Mobile Viewport"
+  ],
+  "processTitle": "Our 4-Stage Web Engineering Methodology",
+  "ctaTitle": "Ready to Launch a Website That Drives Real Growth?",
+  "ctaText": "Schedule a discovery consultation with Sarira IT's web engineering architects. We will evaluate your current site, identify performance gaps, and craft a bespoke proposal."
+ },
+ "logo-branding": {
+  "slug": "logo-branding",
+  "title": "Logo & Branding",
+  "tagline": "Comprehensive brand architecture, iconic mark design, and complete visual identity systems that articulate corporate positioning and command enduring market recognition.",
+  "offerings": [
+   {
+    "name": "Wordmark Logo Design (Logotypes)",
+    "desc": "A wordmark is a custom typographical treatment of a company name that builds immediate name recognition through bespoke letterforms and distinct kerning.",
+    "includes": "Hand-crafted letterforms, multi-weight vector masters, optical sizing variations for small-screen and billboard usage, and full copyright ownership.",
+    "bestFor": "Companies with memorable names (Google, Sony, Visa), tech startups seeking instant name familiarity, and professional services firms.",
+    "meta": [
+     "GRID SPEC // 02"
+    ]
+   },
+   {
+    "name": "Lettermark Logos (Monogram Marks)",
+    "desc": "Monogram logos based on company initials that condense long or complex enterprise names into a punchy, easily recognizable visual mark.",
+    "includes": "Interlocking character geometry, negative-space detailing, monochrome adaptability, and responsive scaling variations.",
+    "bestFor": "Multi-word corporate conglomerates (IBM, HP, HBO), law partnerships, engineering consultancies, and luxury fashion houses.",
+    "meta": [
+     "GRID SPEC // 03"
+    ]
+   },
+   {
+    "name": "Pictorial Mark Logos (Brandmarks)",
+    "desc": "A pictorial mark is a literal graphic icon or illustration that instantly communicates brand essence, industry, or metaphoric identity.",
+    "includes": "Golden ratio curve alignment, mathematically balanced vector coordinates, scalable SVG masters, and high-contrast silhouette functionality.",
+    "bestFor": "Consumer electronics (Apple), logistics (Twitter/X bird, Target), retail, and consumer products seeking instant global visual recognition.",
+    "meta": [
+     "GRID SPEC // 04"
+    ]
+   },
+   {
+    "name": "Abstract Logo Marks",
+    "desc": "A custom geometric or algorithmic symbol that represents your organization's core ethos, agility, or forward-looking mission through conceptual art.",
+    "includes": "Unique non-derivative vector shapes, mathematically computed angles, dynamic color transition specs, and 3D application blueprints.",
+    "bestFor": "Fintech platforms, SaaS enterprises, biotech innovators, venture capital firms, and modern technology conglomerates.",
+    "meta": [
+     "GRID SPEC // 05"
+    ]
+   },
+   {
+    "name": "Combination Mark Logos",
+    "desc": "The most versatile identity format, pairing a distinctive icon or symbol with complementary wordmark typography that can be deployed together or decoupled.",
+    "includes": "Horizontal header lockups, stacked square lockups, decoupled standalone app icon assets, and detailed lockup spacing guidelines.",
+    "bestFor": "Modern B2B enterprises, growing ecommerce brands, healthcare providers, and organizations operating across diverse physical and digital mediums.",
+    "meta": [
+     "GRID SPEC // 06"
+    ]
+   },
+   {
+    "name": "Emblem Logos (Badges & Crests)",
+    "desc": "A unified crest, shield, or circular badge where typography and graphical elements are enclosed within a single self-contained perimeter.",
+    "includes": "Enclosed vector boundaries, intricate line-art detailing, vintage or modern badge styles, and single-color foil/stamp conversions.",
+    "bestFor": "Educational institutions, automotive brands, craft beverage producers, heritage manufacturing firms, and law enforcement agencies.",
+    "meta": [
+     "GRID SPEC // 07"
+    ]
+   },
+   {
+    "name": "Comprehensive Brand Identity Systems",
+    "desc": "An end-to-end visual ecosystem codifying color palettes, typography hierarchies, photographic styles, icon sets, and grid systems for total brand consistency.",
+    "includes": "Primary & secondary color tokens, font hierarchy rules, custom iconography styles, photographic treatment guidelines, and UI component styling.",
+    "bestFor": "Organizations undergoing rebranding, scaling startups onboarding multiple design agencies, and corporate enterprises aiming for unified multi-channel presence.",
+    "meta": [
+     "GRID SPEC // 08"
+    ]
+   },
+   {
+    "name": "Brand Guidelines & Corporate Identity Manuals",
+    "desc": "A comprehensive operational rulebook (Brand Bible) that documents exact dos and don'ts for logo usage, clearances, sizing, backgrounds, and partner co-branding.",
+    "includes": "30 to 80-page interactive PDF document, logo exclusion zones, minimum sizing rules, co-branding lockup matrices, and tone of voice guides.",
+    "bestFor": "Enterprise governance, franchise systems, marketing team onboarding, external PR/agency distribution, and trademark protection.",
+    "meta": []
+   }
+  ],
+  "process": [
+   {
+    "title": "Strategic Discovery & Brand Archetyping",
+    "desc": "We interrogate competitive landscapes, stakeholder goals, target persona psychographics, and industry semiotics to define your foundational brand positioning."
+   },
+   {
+    "title": "Exploratory Concept Generation",
+    "desc": "Our senior designers craft 3 distinct strategic conceptual directions, testing mark geometry, typographic balance, and color resonance in realistic context mockups."
+   },
+   {
+    "title": "Mathematical Refinement & Stress-Testing",
+    "desc": "We refine the chosen direction with geometric precision grids, verifying legibility at micro dimensions (16px favicon) and maximum fidelity on giant outdoor billboards."
+   },
+   {
+    "title": "Master Asset Packaging & Guideline Delivery",
+    "desc": "We assemble comprehensive production asset packs (SVG, EPS, AI, PDF, PNG) across all color spaces, paired with an exhaustive digital brand guideline handbook."
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What master files and asset deliverables are included upon completion?",
+    "a": "You receive full, unencumbered intellectual property ownership and an organized digital asset vault containing vector master files (AI, EPS, SVG) in full color, reverse white, and monochrome black, alongside high-resolution raster files (PNG, JPG) optimized for digital platforms, mobile software, and commercial print."
+   },
+   {
+    "q": "What is the difference between a simple logo design and a complete brand identity system?",
+    "a": "A logo is merely an identifier. A brand identity system encompasses the comprehensive visual ecosystem—including color psychology matrices, typographic hierarchies, iconography libraries, grid systems, photography art direction, tone of voice, and strict governance rules that govern how the organization communicates everywhere."
+   },
+   {
+    "q": "How do you preserve existing brand equity during an identity refresh or redesign?",
+    "a": "When refreshing established brands, we conduct an equity audit to identify which visual cues (distinct silhouettes, signature colors, iconic shapes) your customers instantly recognize. We surgically evolve these elements, shedding outdated visual weight while preserving the trust you spent years establishing."
+   },
+   {
+    "q": "How many initial design directions do you present during discovery?",
+    "a": "We present 3 strategically divergent, fully realized design directions. Each concept is presented in authentic mockups—such as website interfaces, corporate stationery, mobile apps, and environmental signage—allowing executive stakeholders to evaluate how the identity functions in the real world."
+   },
+   {
+    "q": "Do you provide guidelines for our internal software engineering and design teams?",
+    "a": "Yes. Our brand manuals feature dedicated UI/UX integration sections detailing Hex/RGB design tokens, CSS typography rules, icon grid standards, and component styling to ensure engineering teams implement the brand seamlessly into web and mobile products."
+   },
+   {
+    "q": "How long does a comprehensive corporate identity project typically take?",
+    "a": "A standard corporate visual identity engagement takes between 3 to 6 weeks from initial discovery workshop to final guideline and asset delivery, ensuring adequate time for deep market research, executive review cycles, and exhaustive multi-platform stress testing."
+   }
+  ],
+  "extra": [
+   "PURPOSE-BUILT ARCHETYPE: SWISS STYLE BRAND IDENTITY BOARD",
+   "### Specialized Offerings & Service Framework",
+   "Enterprise Ready • SLA Guaranteed",
+   "GRID SPEC // 01"
+  ],
+  "processTitle": "Our 4-Stage Strategic Identity Process",
+  "ctaTitle": "Build a Brand That Commands Market Leadership",
+  "ctaText": "Schedule a brand strategy workshop with Sarira IT's design leadership to clarify your market positioning, elevate customer trust, and unify your corporate presence."
+ },
+ "print-design": {
+  "slug": "print-design",
+  "title": "Print Design",
+  "tagline": "High-precision physical media, corporate collateral, and commercial print assets engineered for impeccable brand consistency, tactile impact, and press perfection.",
+  "offerings": [
+   {
+    "name": "Business Card Design",
+    "desc": "A business card is a primary tactile ambassador of personal and corporate credibility, conveying essential professional contact details and brand identity in a compact physical format.",
+    "includes": "Standard 3.5\" x 2\" or European 85x55mm formats, 350-450 GSM luxury stock, spot varnish masks, QR code integrations for vCard, and vector typography.",
+    "bestFor": "Executive networking, trade expos, C-suite introductions, client onboarding meetings, and sales team field kits.",
+    "meta": [
+     "⊕ CMYK PRESS READY"
+    ]
+   },
+   {
+    "name": "Brochure Design (Bi-Fold, Tri-Fold & Multi-Page)",
+    "desc": "Structured editorial brochures designed to guide potential buyers through comprehensive product suites, company capabilities, or service breakdowns with persuasive narrative flow.",
+    "includes": "A4/A5 bi-fold, 6-panel roll/z-fold tri-folds, and 8 to 32-page saddle-stitch or perfect-bound corporate capability brochures with spot UV accents.",
+    "bestFor": "In-depth sales presentations, conference handout materials, B2B procurement packages, and showroom information desks.",
+    "meta": [
+     "⊕ CMYK PRESS READY"
+    ]
+   },
+   {
+    "name": "Flyer Design (Promotional, Event & Product)",
+    "desc": "Single or double-sided promotional flyers engineered for high-velocity visual absorption and immediate consumer or attendee response.",
+    "includes": "A5/DL/A4 standard formats, 170-250 GSM gloss or silk finishes, tear-off perforated coupons, and CMYK offset or digital high-run preparation.",
+    "bestFor": "Product launches, seasonal retail promotions, grand openings, conference event schedules, and targeted local commercial distributions.",
+    "meta": [
+     "⊕ CMYK PRESS READY"
+    ]
+   },
+   {
+    "name": "Poster Design (Advertising & Educational)",
+    "desc": "Large-format visual statements that command optical attention from a distance, conveying a singular memorable message across public and commercial spaces.",
+    "includes": "A3, A2, A1, A0 and custom architectural dimensions, 300 DPI high-resolution master vectors, UV-resistant ink calibrations, and mounted display specs.",
+    "bestFor": "Retail window showcases, campus announcements, event venue signage, corporate culture office displays, and transit advertising.",
+    "meta": [
+     "⊕ CMYK PRESS READY"
+    ]
+   },
+   {
+    "name": "Catalogue Design (Product & Service Catalogues)",
+    "desc": "Multi-page systematic publications indexing extensive product inventories, technical specifications, dimensional drawings, and SKU pricing.",
+    "includes": "16 to 120+ pages, section divider tabs, barcode/SKU tables, indexed product search appendices, and dual digital-interactive PDF output.",
+    "bestFor": "Wholesale supplier distribution, industrial parts catalogs, fashion and furniture collections, and B2B vendor purchasing guides.",
+    "meta": [
+     "⊕ CMYK PRESS READY"
+    ]
+   },
+   {
+    "name": "Banner Design for Print (Indoor & Outdoor)",
+    "desc": "Heavy-duty flexible signage, pull-up roll banners, vinyl backdrops, and trade show booth graphics engineered for durability and visual prominence.",
+    "includes": "Pull-up 850x2000mm rollups, vinyl PVC banners, mesh outdoor banners, fabric tension backdrops, and seamless step-and-repeat media walls.",
+    "bestFor": "Trade exhibition booths, convention keynote stages, sports tournament sidelines, construction site hoarding, and store promotions.",
+    "meta": [
+     "⊕ CMYK PRESS READY"
+    ]
+   },
+   {
+    "name": "Letterhead Design",
+    "desc": "Official corporate stationery featuring authenticated legal branding, company registration data, contact channels, and strict typographical alignment for corporate documentation.",
+    "includes": "A4 and US Letter sizes, pre-printed offset templates on 100-120 GSM bond paper, paired with matching editable Microsoft Word and Google Docs digital templates.",
+    "bestFor": "Formal contracts, client proposals, executive correspondence, official certificates, and investor reports.",
+    "meta": [
+     "⊕ CMYK PRESS READY"
+    ]
+   },
+   {
+    "name": "Envelope Design",
+    "desc": "Custom-branded mailing envelopes featuring sender address hierarchy, secure interior tint patterns, and window or non-window layout compliance.",
+    "includes": "DL, C5, C4 sizes, self-seal and peel-and-seal finishes, full-bleed external branding, security tint interiors, and custom return address styling.",
+    "bestFor": "Direct-mail campaigns, invoice delivery, confidential executive communications, and official shareholder mailings.",
+    "meta": [
+     "⊕ CMYK PRESS READY"
+    ]
+   },
+   {
+    "name": "Presentation Folder Design",
+    "desc": "Heavy-stock branded folders featuring interior die-cut pockets, document security slots, and business card slits used to assemble client proposals and contracts.",
+    "includes": "Single or double pocket die-lines, business card slits, 350+ GSM rigid board stock, soft-touch matte lamination, and interior spot varnish accents.",
+    "bestFor": "Tender and bid submissions, financial advisory dossiers, client onboarding welcome kits, and luxury property documentation.",
+    "meta": [
+     "⊕ CMYK PRESS READY"
+    ]
+   },
+   {
+    "name": "Calendar Design (Desk & Wall)",
+    "desc": "Functional 12-month desk or wall calendars that keep corporate branding, core services, and contact information permanently in front of client decision-makers.",
+    "includes": "Wiro-bound tent desk calendars, A3 spiral-bound wall calendars, 250 GSM silk leaves, silver/black binding coils, and custom highlight markers.",
+    "bestFor": "Annual client appreciation gifts, executive desktop placements, distributor partner holiday mailings, and internal corporate gifting.",
+    "meta": [
+     "⊕ CMYK PRESS READY"
+    ]
+   },
+   {
+    "name": "Invitation & Event Stationery Design",
+    "desc": "Exclusive formal invitations, gala admission cards, seating charts, place cards, and VIP credentials that set the tone for prestigious corporate events.",
+    "includes": "Duplexed 600+ GSM cotton stock, foil-pressed metallic lettering, matching RSVP cards, custom envelope liners, and personalized guest name printing.",
+    "bestFor": "Annual shareholder galas, product launch VIP nights, awards ceremonies, executive roundtables, and high-profile charity benefits.",
+    "meta": []
+   }
+  ],
+  "process": [
+   {
+    "title": "Technical Discovery & Substrate Audit",
+    "desc": "We review your target physical medium, printing press constraints (offset vs digital), paper weight (GSM), finishing options (emboss, foil, spot UV), and distribution requirements."
+   },
+   {
+    "title": "Architectural Layout & Typography Grid",
+    "desc": "We construct mathematical baseline grids, hierarchy systems, margins, and content structures, ensuring optimum readability and visual balance across every page spread."
+   },
+   {
+    "title": "Prepress Preflight & Color Calibration",
+    "desc": "We execute deep preflight checks: converting to certified CMYK profiles, verifying 300+ DPI asset resolution, calibrating Pantone spot colors, setting bleed, slug, and safety margins."
+   },
+   {
+    "title": "Press-Ready Delivery & Vendor Handoff",
+    "desc": "We package ISO-compliant PDF/X files, font outlines, vector master files, and print spec sheets. We coordinate directly with your printing facility for proof approval."
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What file formats and specifications do you deliver for print projects?",
+    "a": "We deliver industry-standard, press-ready PDF/X-1a and PDF/X-4 files complete with crop marks, 3mm to 5mm bleeds, embedded font outlines, and CMYK/Pantone color spaces. Additionally, we provide organized master working files in Adobe InDesign, Illustrator, and Photoshop along with all packaged assets and typography documentation."
+   },
+   {
+    "q": "Can Sarira IT coordinate directly with our chosen commercial printing press?",
+    "a": "Yes. We frequently act as the technical liaison between your marketing team and the commercial printer. We review the printer’s prepress specification sheet, verify color profiles, approve digital hardcopy proofs, and resolve any technical press inquiries to guarantee that the final physical result matches the digital design flawlessly."
+   },
+   {
+    "q": "What is the typical turnaround time for corporate print design collateral?",
+    "a": "Timelines depend on publication complexity. Standard marketing collateral like tri-fold brochures, sales sheets, and stationery suites typically take 3 to 7 business days. Complex multi-page documents such as corporate annual reports, technical whitepapers, or extensive catalogs usually range from 2 to 4 weeks including editorial layout, proofing cycles, and final preflight validation."
+   },
+   {
+    "q": "How do you ensure color accuracy between our digital branding and physical print?",
+    "a": "RGB screens display colors through emitted light, while print relies on absorbed ink pigments (CMYK). To prevent dull or mismatched colors, we utilize certified Pantone Matching System (PMS) swatches for critical brand colors and perform strict CMYK gamut mapping, verifying against standard ISO and FOGRA print profiles."
+   },
+   {
+    "q": "Do you assist with selecting paper stocks and specialty finishing options?",
+    "a": "Yes. Our senior print specialists provide comprehensive recommendations for paper stock weights (GSM), finishes (silk, matte, gloss, textured, or cotton rag), and specialty embellishments such as soft-touch lamination, blind debossing, hot foil stamping, and spot UV varnish to maximize the tactile impact of your collateral."
+   },
+   {
+    "q": "Can you refresh or adapt existing print artwork created by another agency?",
+    "a": "Absolutely. If you have legacy print files that need modernization, content updates, rebranding, or technical correction for a new print run, our team can audit the existing source assets, repair resolution or color profile discrepancies, and deliver immaculate new print packages."
+   }
+  ],
+  "extra": [
+   "PURPOSE-BUILT ARCHETYPE: EDITORIAL PRINT SPECIMEN BROADSHEET",
+   "### Specialized Offerings & Service Framework",
+   "Enterprise Ready • SLA Guaranteed",
+   "⊕ CMYK PRESS READY"
+  ],
+  "processTitle": "Our 4-Stage Print Production Methodology",
+  "ctaTitle": "Ready to Elevate Your Physical Brand Presence?",
+  "ctaText": "Consult with Sarira IT's dedicated print design and production specialists. We will analyze your collateral needs, recommend optimum finishes, and provide an accurate timeline and transparent quotation."
+ },
+ "packaging-product-design": {
+  "slug": "packaging-product-design",
+  "title": "Packaging & Product Design",
+  "tagline": "Structural packaging, retail shelf presentation, label systems, and premium container graphics engineered for tactile appeal, supply chain durability, and shelf conversion.",
+  "offerings": [
+   {
+    "name": "Custom Box & Carton Packaging Design",
+    "desc": "Engineered folding cartons, corrugated shipping mailers, and product presentation boxes designed from dielines to shelf-ready graphics.",
+    "includes": "Custom dieline vector blueprints, reverse tuck-end or auto-bottom specs, corrugated flute thickness calculations, and 3D photorealistic mockups.",
+    "bestFor": "Consumer packaged goods (CPG), electronics retail boxes, direct-to-consumer subscription boxes, and pharmaceutical packaging.",
+    "meta": [
+     "✂ DIELINE SPECIFICATION APPLIED"
+    ]
+   },
+   {
+    "name": "Product Label & Die-Cut Sticker Systems",
+    "desc": "High-durability product labels, wraparound container stickers, and regulatory compliance panels designed for bottles, jars, cans, and tubes.",
+    "includes": "Waterproof vinyl and metallic substrates, matte/gloss protective varnishes, barcoding/QR code placement, and regulatory compliance typography.",
+    "bestFor": "Cosmetics and skincare containers, gourmet food jars, craft beverages, chemical products, and health supplements.",
+    "meta": [
+     "✂ DIELINE SPECIFICATION APPLIED"
+    ]
+   },
+   {
+    "name": "Flexible Pouches & Stand-Up Sachets",
+    "desc": "Barrier film pouches, stand-up resealable zip-pouches, and single-serve sachets engineered for product freshness, lightweight shipping, and modern retail aesthetics.",
+    "includes": "Stand-up bottom gusset dielines, transparent window cutouts, resealable zip calibrations, and metallic barrier film finish specs.",
+    "bestFor": "Specialty coffee roasters, protein powders, organic snacks, pet food, and agricultural seed packaging.",
+    "meta": [
+     "✂ DIELINE SPECIFICATION APPLIED"
+    ]
+   },
+   {
+    "name": "Bottle, Jar & Beverage Packaging",
+    "desc": "Custom 360-degree cylindrical label wraps, neck collars, shrink sleeves, and embossed bottle graphics tailored for glass, aluminum, and PET containers.",
+    "includes": "Full shrink-sleeve vector dielines, metallic ink layer separations, tamper-evident neck band graphics, and waterproof adhesive specs.",
+    "bestFor": "Artisanal spirits and wines, cold-pressed juices, premium olive oils, luxury perfumes, and pharmaceutical tinctures.",
+    "meta": [
+     "✂ DIELINE SPECIFICATION APPLIED"
+    ]
+   },
+   {
+    "name": "Retail Shelf-Ready & POP Display Packaging",
+    "desc": "Point-of-Purchase (POP) display boxes, counter display units (CDU), and shelf-ready packaging (SRP) that ship flat and pop up instantly at retail checkout.",
+    "includes": "Corrugated cardboard structural engineering, pop-up header boards, tiered divider slots, and rapid-assembly folding patterns.",
+    "bestFor": "Supermarket checkout impulse items, pharmacy counter displays, cosmetics counters, and electronics accessory displays.",
+    "meta": [
+     "✂ DIELINE SPECIFICATION APPLIED"
+    ]
+   },
+   {
+    "name": "Luxury Rigid Box & Gift Set Packaging",
+    "desc": "Ultra-premium rigid board presentation boxes featuring magnetic closures, custom EVA foam inserts, satin lining, and luxury tactile finishes.",
+    "includes": "Magnetic flip-top closures, custom high-density foam product cutouts, hot foil stamping, debossed logos, and textured specialty wraps.",
+    "bestFor": "High-end luxury jewelry, flagship smartphones, corporate VIP executive gifts, and limited-edition collectors items.",
+    "meta": []
+   }
+  ],
+  "process": [
+   {
+    "title": "Ergonomic Analysis & Structural CAD Dielines",
+    "desc": "We evaluate product dimensions, fragility, shelf dimensions, and weight distribution to construct precise mathematical vector dielines and fold sequences."
+   },
+   {
+    "title": "Graphic Artwork & Optical Shelf Calibration",
+    "desc": "Our designers craft high-impact front-of-pack graphics, hierarchy typography, regulatory layouts, and color systems optimized for instant shelf recognition."
+   },
+   {
+    "title": "Photorealistic 3D Prototyping & Stress-Testing",
+    "desc": "We render 360-degree photorealistic 3D simulations showing material reflections, spot varnishes, and debossing, eliminating guesswork prior to physical tooling."
+   },
+   {
+    "title": "Prepress Preparation & Factory Production Handoff",
+    "desc": "We supply certified press-ready files with separated spot varnish/emboss layers, Pantone matching specifications, and provide technical guidance during manufacturer proofing."
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Do you provide custom dielines or must we supply dielines from our packaging manufacturer?",
+    "a": "We can do both. If your manufacturer has supplied an existing CAD dieline (PDF or EPS), we construct the artwork precisely to their exact specifications. Alternatively, our structural engineers can design custom dielines from scratch tailored to your exact physical product dimensions."
+   },
+   {
+    "q": "How do you handle specialty finishes like spot UV, embossing, and foil stamping?",
+    "a": "All specialty finishes are engineered on separate, color-coded vector layers with precise 100% black masks and vector cut lines. We document the exact foil Pantone shades, deboss depths, and varnish clearances required by your packaging print vendor."
+   },
+   {
+    "q": "Can you ensure our packaging meets international regulatory and labeling standards?",
+    "a": "Yes. We have deep experience designing compliant packaging for FDA (USA), EU CE, FSSAI (India), and UK regulatory requirements—including mandatory nutritional facts tables, net weight typography sizing, ingredient hierarchies, barcodes, and required safety warnings."
+   },
+   {
+    "q": "Do you supply photorealistic 3D mockups for our e-commerce store and marketing pitch decks?",
+    "a": "Absolutely. Every packaging project includes high-resolution, photorealistic 3D renders with authentic studio lighting, material textures, and transparency reflections suitable for Shopify, Amazon A+ content, and retail buyer presentations."
+   },
+   {
+    "q": "Can you advise on sustainable and eco-friendly packaging materials?",
+    "a": "Yes. We actively champion sustainable packaging innovation and can advise on recycled Kraft boards, biodegradable soy-based inks, water-based varnishes, molded pulp inserts, and plastic-free structural closures that reduce environmental impact without sacrificing luxury feel."
+   },
+   {
+    "q": "What is the typical turnaround time for a complete packaging design suite?",
+    "a": "A complete packaging design project typically requires 2 to 4 weeks depending on the number of SKUs and structural complexity, encompassing initial CAD dieline construction, graphic design iterations, 3D render approval, and final preflight file separation."
+   }
+  ],
+  "extra": [
+   "PURPOSE-BUILT ARCHETYPE: 3D DIMENSIONAL PACKAGING SHELF",
+   "### Specialized Offerings & Service Framework",
+   "Enterprise Ready • SLA Guaranteed",
+   "✂ DIELINE SPECIFICATION APPLIED"
+  ],
+  "processTitle": "Our 4-Stage Packaging Engineering Lifecycle",
+  "ctaTitle": "Ready to Transform Your Product Packaging?",
+  "ctaText": "Collaborate with Sarira IT's packaging engineering team to create structural dielines and stunning shelf artwork that captivates consumers and drives off-shelf conversion."
+ },
+ "video-production": {
+  "slug": "video-production",
+  "title": "Video Production",
+  "tagline": "End-to-end commercial cinematography, corporate brand films, animated explainers, and high-velocity social video engineered for cinematic impact and conversion.",
+  "offerings": [
+   {
+    "name": "Corporate Brand Films & Origin Stories",
+    "desc": "High-production-value cinematic films that articulate company vision, founder ethos, culture, and market impact to inspire clients, partners, and investors.",
+    "includes": "Cinema-grade 4K ProRes masters, cinematic color grade LUTs, licensed orchestral scores, and multi-format cuts for web and conference keynotes.",
+    "bestFor": "Website homepage heroes, annual general meetings, venture capital fundraising pitch decks, and enterprise recruitment campaigns.",
+    "meta": [
+     "REC ● 00:02:45 // 4K 60FPS"
+    ]
+   },
+   {
+    "name": "Commercial & Promotional Advertising Videos",
+    "desc": "Fast-paced, hook-driven commercial video ads crafted to capture attention within 3 seconds, deliver compelling value, and drive immediate customer action.",
+    "includes": "15s, 30s, and 60s cutdowns, 16:9 widescreen, 1:1 square, and 9:16 vertical exports, custom sound effects, and clear call-to-action overlays.",
+    "bestFor": "YouTube preroll ads, television commercials, connected TV (CTV) streaming, and paid social performance campaigns.",
+    "meta": [
+     "REC ● 00:03:45 // 4K 60FPS"
+    ]
+   },
+   {
+    "name": "Product Showcase & 3D Feature Demos",
+    "desc": "Detailed visual walkthroughs highlighting physical product craftsmanship, software UI interactions, or mechanical assembly with micro-detail.",
+    "includes": "Studio tabletop lighting, 3D exploded component renders, UI interaction zooms, and technical specification overlay graphics.",
+    "bestFor": "Ecommerce product pages, Kickstarter/crowdfunding launches, hardware technical specifications, and SaaS feature announcements.",
+    "meta": [
+     "REC ● 00:04:45 // 4K 60FPS"
+    ]
+   },
+   {
+    "name": "2D & 3D Animated Explainer Videos",
+    "desc": "Engaging animated narratives that translate complex technical concepts, abstract business models, or data flows into crystal-clear visual stories.",
+    "includes": "Custom vector character illustration, 60 FPS motion graphics, professional studio voiceover, kinetic typography, and sound effects mixing.",
+    "bestFor": "Fintech and SaaS onboarding, medical device explanations, cryptocurrency/blockchain protocols, and complex B2B workflow solutions.",
+    "meta": [
+     "REC ● 00:05:45 // 4K 60FPS"
+    ]
+   },
+   {
+    "name": "Customer Success & Case Study Testimonials",
+    "desc": "Documentary-style interview videos highlighting authentic customer transformations, measurable metrics, and genuine executive advocacy.",
+    "includes": "Dual-camera interview setups, animated metric callout graphics (e.g., '+340% ROI'), professional audio leveling, and case study highlight clips.",
+    "bestFor": "B2B sales enablement decks, bottom-of-funnel landing pages, enterprise RFPs, and client renewal showcases.",
+    "meta": [
+     "REC ● 00:06:45 // 4K 60FPS"
+    ]
+   },
+   {
+    "name": "Short-Form Social Media Content (Reels, TikTok & Shorts)",
+    "desc": "Vertical-first, fast-cut video assets engineered around platform algorithms, trending audio, and rapid engagement triggers to build organic reach.",
+    "includes": "9:16 vertical full HD, burned-in dynamic captions, sound-effect punctuation, visual B-roll pop-ins, and high-frequency content batching.",
+    "bestFor": "Instagram Reels, TikTok business accounts, YouTube Shorts, and LinkedIn vertical video feeds.",
+    "meta": []
+   }
+  ],
+  "process": [
+   {
+    "title": "Strategic Concept & Script Architecture",
+    "desc": "We develop audience-centric narrative scripts, visual moodboards, message framing, and scene-by-scene storyboard layouts aligned with your campaign goals."
+   },
+   {
+    "title": "Production & Principal Cinematography",
+    "desc": "We deploy cinema camera systems (RED/ARRI), high-CRI lighting rigs, professional audio capture, and direct live talent or execute 3D motion animation assets."
+   },
+   {
+    "title": "Editorial Post-Production & Motion Polish",
+    "desc": "Our editors craft the visual rhythm, apply dynamic transitions, composite 2D/3D visual effects, integrate animated titles, and refine narrative pacing."
+   },
+   {
+    "title": "Color Grading, Sound Design & Multi-Format Master",
+    "desc": "We perform precision color grading, master dialogue and sound effects, and export multi-ratio deliverables (16:9, 9:16, 1:1) optimized for web and social algorithms."
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Do you handle scriptwriting and storyboarding, or must we supply our own script?",
+    "a": "Our team handles the complete creative writing process from start to finish. We conduct discovery interviews to understand your core message and audience, craft high-impact narrative scripts, and illustrate full visual storyboards for your review and approval prior to production."
+   },
+   {
+    "q": "What is the typical timeline to produce an animated explainer or corporate brand video?",
+    "a": "A standard 60-to-90 second animated SaaS explainer typically takes 3 to 4 weeks from script approval to final sound mastering. Live-action corporate video shoots typically require 4 to 6 weeks, accommodating location scouting, filming schedules, editing rough-cuts, and color grading."
+   },
+   {
+    "q": "Do you provide professional voiceover talent and licensed commercial music?",
+    "a": "Yes. We source native-speaking, professional voiceover artists across multiple accents, genders, and languages, and manage commercial audio licensing from world-class music libraries, ensuring all music and sound effects are fully cleared for international broadcast and digital ad use."
+   },
+   {
+    "q": "Will we receive different aspect ratios for Instagram Reels, YouTube, and LinkedIn?",
+    "a": "Yes. We shoot and animate with multi-platform delivery in mind. Every project can be exported in standard widescreen (16:9), vertical mobile (9:16 for Reels, TikTok, and YouTube Shorts), and square (1:1 for LinkedIn and Meta feeds) with appropriately adjusted typography framing."
+   },
+   {
+    "q": "Can you animate our actual software interface or do you create conceptual UI visuals?",
+    "a": "We can do both. We can capture high-resolution vector recordings of your live software interface, or we can build stylized, simplified vector UI animations that showcase your platform's most powerful workflows without cluttering the screen with unnecessary technical details."
+   },
+   {
+    "q": "Who owns the copyright and master raw footage of the completed videos?",
+    "a": "Upon final project sign-off and settlement, full and unencumbered commercial copyright of the finalized master videos is transferred completely to your organization for perpetual, royalty-free usage across any global medium."
+   }
+  ],
+  "extra": [
+   "PURPOSE-BUILT ARCHETYPE: 16:9 CINEMA STORYBOARD TIMELINE",
+   "### Specialized Offerings & Service Framework",
+   "Enterprise Ready • SLA Guaranteed",
+   "REC ● 00:01:45 // 4K 60FPS"
+  ],
+  "processTitle": "Our 4-Stage Cinematic Production Framework",
+  "ctaTitle": "Bring Your Brand Vision to Life Through Video",
+  "ctaText": "Partner with Sarira IT's video production and motion graphics studio to craft captivating corporate films and explainer videos that captivate prospects and drive commercial results."
+ },
+ "web-applications": {
+  "slug": "web-applications",
+  "title": "Web Applications",
+  "tagline": "Scalable cloud SaaS architectures, complex internal business portals, real-time dashboards, and workflow automation platforms engineered for faultless reliability.",
+  "offerings": [
+   {
+    "name": "Multi-Tenant SaaS Cloud Platforms",
+    "desc": "Commercial software products designed for multi-tenant scalability, automated customer billing, tenant data isolation, and API-first ecosystem connectivity.",
+    "includes": "Multi-tenant database isolation, role-based access control (RBAC), automated recurring subscription billing, user self-onboarding, and developer REST/GraphQL APIs.",
+    "bestFor": "B2B software ventures, niche industry management tools, analytics platforms, and collaborative cloud productivity solutions.",
+    "meta": [
+     "MICROSERVICE // MODULE 02"
+    ]
+   },
+   {
+    "name": "Enterprise Analytics & Real-Time Dashboards",
+    "desc": "Interactive data visualization portals that aggregate information from disparate databases and APIs into actionable executive dashboards.",
+    "includes": "Real-time live metric counters, interactive date-range filtering, exportable PDF/Excel executive reports, custom alert threshold triggers, and drill-down data grids.",
+    "bestFor": "Financial portfolio monitoring, manufacturing operational KPIs, marketing agency client reporting, and logistics supply chain tracking.",
+    "meta": [
+     "MICROSERVICE // MODULE 03"
+    ]
+   },
+   {
+    "name": "Client & Customer Self-Service Portals",
+    "desc": "Secure, authenticated customer interfaces where clients can manage accounts, track project progress, access invoices, submit tickets, and upload documents.",
+    "includes": "Secure two-factor authentication (2FA), document upload/download repositories, live support ticketing, invoice history with payment gateway, and activity logs.",
+    "bestFor": "Accounting and legal client portals, construction progress trackers, healthcare patient records, and insurance policyholder dashboards.",
+    "meta": [
+     "MICROSERVICE // MODULE 04"
+    ]
+   },
+   {
+    "name": "Internal Operations & Administrative Panels",
+    "desc": "Custom backend control centers tailored specifically to your company's proprietary data structures, approval workflows, and administrative operations.",
+    "includes": "Granular role-based permissions, bulk record editing, CSV/Excel import-export engines, comprehensive audit trails, and automated email/Slack alerts.",
+    "bestFor": "Customer support management, content moderation, order dispatch control, user account provisioning, and internal compliance verification.",
+    "meta": [
+     "MICROSERVICE // MODULE 05"
+    ]
+   },
+   {
+    "name": "Custom Workflow Automation Software",
+    "desc": "Intelligent business workflow engines that eliminate repetitive manual data entry by routing tasks, triggering approvals, and synchronizing APIs.",
+    "includes": "Visual or programmatic state machines, multi-stage approval hierarchies, third-party API webhooks, automated document generation, and error-handling fallback queues.",
+    "bestFor": "Loan application approvals, employee onboarding pipelines, procurement purchase requisitions, and vendor compliance certification.",
+    "meta": [
+     "MICROSERVICE // MODULE 06"
+    ]
+   },
+   {
+    "name": "Resource Scheduling & Asset Booking Systems",
+    "desc": "Interactive scheduling platforms designed to manage room reservations, heavy equipment rentals, medical personnel calendars, and shared assets.",
+    "includes": "Real-time double-booking prevention locks, interactive drag-and-drop timeline calendars, Google/Outlook calendar synchronization, and automated SMS/email reminders.",
+    "bestFor": "Shared co-working conference rooms, medical operating theatre booking, commercial vehicle fleet scheduling, and studio rental facilities.",
+    "meta": []
+   }
+  ],
+  "process": [
+   {
+    "title": "Technical Specification & Database Modeling",
+    "desc": "We establish entity-relationship diagrams (ERDs), API contract schemas, cloud infrastructure blueprints, and security threat modeling before coding."
+   },
+   {
+    "title": "Reactive UI Architecture & Component Engineering",
+    "desc": "Our frontend engineers construct modular, responsive dashboards in React or Next.js, integrating state management and interactive visualizations."
+   },
+   {
+    "title": "High-Throughput API & Microservices Development",
+    "desc": "We build fast, scalable backend services in Node.js, Python, or Go, configuring robust database indexes, security validation, and automated unit tests."
+   },
+   {
+    "title": "Automated CI/CD, Penetration Testing & Deployment",
+    "desc": "We execute automated vulnerability scans, perform load testing up to 10,000 requests/sec, and deploy on containerized cloud infrastructure with 99.9% SLA."
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What technology stacks do you specialize in for custom web application development?",
+    "a": "We specialize in modern, battle-tested full-stack technologies: React, Vue, Next.js, and TypeScript on the frontend; Node.js, Python (FastAPI/Django), and Go on the backend; PostgreSQL, MongoDB, and Redis for data persistence; and Docker, Kubernetes, AWS, and Google Cloud for scalable cloud hosting."
+   },
+   {
+    "q": "How do you ensure enterprise data security and regulatory compliance?",
+    "a": "We integrate enterprise-grade security protocols: AES-256 database encryption at rest, TLS 1.3 in transit, role-based access control (RBAC), multi-factor authentication (MFA), audit logging, and vulnerability penetration testing to meet GDPR, HIPAA, and SOC2 compliance standards."
+   },
+   {
+    "q": "Will we own the full source code and intellectual property of the web application?",
+    "a": "Yes, 100%. Upon project completion, all source code, Git repositories, architectural documentation, database schemas, and intellectual property rights are transferred entirely to your organization without any lingering licensing obligations."
+   },
+   {
+    "q": "How do you handle software maintenance, bug fixes, and feature updates post-launch?",
+    "a": "We offer structured Service Level Agreements (SLAs) providing dedicated DevOps monitoring, automated security patch updates, proactive database optimization, and allocated monthly engineering hours for continuous feature enhancement."
+   },
+   {
+    "q": "Can the custom web application integrate with our existing ERP and CRM software?",
+    "a": "Yes. We have extensive experience building bi-directional API connectors for Salesforce, SAP, Oracle, Microsoft Dynamics, HubSpot, Stripe, QuickBooks, and bespoke legacy mainframe systems, ensuring automated data synchronization."
+   },
+   {
+    "q": "What is the typical development timeline for an enterprise web application MVP?",
+    "a": "A focused Minimum Viable Product (MVP) typically takes 8 to 12 weeks. Large-scale enterprise portals and multi-tenant SaaS platforms featuring complex multi-tier permissions, billing, and real-time analytics typically range between 12 to 20 weeks."
+   }
+  ],
+  "extra": [
+   "PURPOSE-BUILT ARCHETYPE: SAAS CLOUD CONSOLE & MICROSERVICES",
+   "### Specialized Offerings & Service Framework",
+   "Enterprise Ready • SLA Guaranteed",
+   "MICROSERVICE // MODULE 01"
+  ],
+  "processTitle": "Our 4-Stage Full-Stack Engineering Methodology",
+  "ctaTitle": "Build Your Proprietary Web Application with Sarira IT",
+  "ctaText": "Schedule a technical architecture consultation with our software engineering leadership to review your requirements, system architecture, and development roadmap."
+ },
+ "ecommerce-development": {
+  "slug": "ecommerce-development",
+  "title": "Ecommerce Development",
+  "tagline": "High-converting online retail architectures, custom shopping experiences, secure checkout pipelines, and ERP-integrated ecommerce platforms engineered for scale.",
+  "offerings": [
+   {
+    "name": "B2C Direct-to-Consumer Retail Stores",
+    "desc": "Consumer-focused online storefronts optimized for effortless product discovery, lightning-fast mobile checkouts, and high cart conversion rates.",
+    "includes": "Shopify Plus / WooCommerce custom engineering, localized currency & tax engines, Apple Pay / Google Pay / Klarna integration, and upsell modules.",
+    "bestFor": "Fashion and apparel labels, consumer electronics brands, beauty and cosmetics, packaged food, and lifestyle product manufacturers.",
+    "meta": [
+     "HIGH CONVERSION"
+    ]
+   },
+   {
+    "name": "B2B Wholesale & Distributor Ordering Portals",
+    "desc": "Specialized commercial portals featuring tiered customer-specific pricing, bulk order matrix grids, credit term limits, and corporate procurement approval chains.",
+    "includes": "Tiered price lists per customer group, Net-30/60 purchase order checkout, bulk quantity discounts, tax exemption handling, and quote-to-order workflows.",
+    "bestFor": "Industrial supply distributors, food and beverage wholesalers, medical equipment suppliers, and multi-brand apparel manufacturers.",
+    "meta": [
+     "HIGH CONVERSION"
+    ]
+   },
+   {
+    "name": "Single-Vendor Flagship Brand Stores",
+    "desc": "Immersive, narrative-driven digital flagship stores focused on a tightly curated product line with custom 3D animations and brand storytelling.",
+    "includes": "Custom headless frontend (Next.js / Shopify Storefront API), interactive 3D product viewports, video storytelling sections, and custom bundle builders.",
+    "bestFor": "Luxury watchmakers, designer eyewear brands, innovative hardware tech startups, and boutique fragrance creators.",
+    "meta": [
+     "HIGH CONVERSION"
+    ]
+   },
+   {
+    "name": "Multi-Vendor Marketplace Platforms",
+    "desc": "Complex digital commerce platforms allowing multiple independent vendors to register, upload catalogs, fulfill orders, and receive automated payout commissions.",
+    "includes": "Stripe Connect automated vendor splits, individual seller storefronts, centralized customer reviews, vendor commissions management, and dispute resolution portals.",
+    "bestFor": "Regional artisan marketplaces, specialized niche equipment rentals, vintage goods platforms, and multi-brand boutique aggregators.",
+    "meta": [
+     "HIGH CONVERSION"
+    ]
+   },
+   {
+    "name": "Subscription & Recurring Commerce Platforms",
+    "desc": "Specialized stores built around automated recurring orders, curated subscription boxes, membership refill clubs, and subscriber portal management.",
+    "includes": "Recharge / Stripe Billing integration, build-a-box custom bundle algorithms, skip/pause subscription customer portals, and dunning automation.",
+    "bestFor": "Subscription coffee and snack clubs, vitamin and health supplements, pet food deliveries, and recurring filter/razor replacements.",
+    "meta": [
+     "HIGH CONVERSION"
+    ]
+   },
+   {
+    "name": "Digital Product & Downloadable Stores",
+    "desc": "Instant-fulfillment digital platforms selling software licenses, digital assets, templates, e-learning materials, and media files with automated delivery.",
+    "includes": "Encrypted Amazon S3 download delivery, automated API-driven license key distribution, customer library accounts, and zero shipping logistics overhead.",
+    "bestFor": "Software vendors, digital template designers, stock media libraries, online course creators, and research report publishers.",
+    "meta": []
+   }
+  ],
+  "process": [
+   {
+    "title": "Catalog Architecture & Funnel Strategy",
+    "desc": "We analyze product catalog schemas, customer purchasing habits, payment methods, shipping logistics, and tax requirements to engineer the storefront strategy."
+   },
+   {
+    "title": "High-Conversion Storefront UI/UX Design",
+    "desc": "Our designers craft frictionless mobile product pages, quick-view drawers, sticky checkout bars, and upsell modules optimized for maximum conversion."
+   },
+   {
+    "title": "Platform Engineering & Integration Webhooks",
+    "desc": "We build scalable database structures, implement payment gateways, set up automated shipping webhooks, and synchronize real-time inventory channels."
+   },
+   {
+    "title": "Stress-Testing, Security Audit & Launch",
+    "desc": "We simulate 5,000+ concurrent users, test end-to-end payment transactions, verify SSL/PCI compliance, and deploy on high-availability cloud infrastructure."
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Which e-commerce platform do you recommend: WooCommerce, Shopify, or Custom?",
+    "a": "The ideal platform depends on your operational model. WooCommerce provides complete data ownership, unlimited customization, zero transaction fees, and deep WordPress integration. Shopify is fantastic for turnkey simplicity. For enterprise architectures requiring custom microservices, we build headless commerce engines using Next.js and robust GraphQL APIs."
+   },
+   {
+    "q": "How do you secure customer credit card details and transaction security?",
+    "a": "We enforce strict PCI-DSS compliance by integrating tokenized payment gateways such as Stripe, Razorpay, and PayPal. Sensitive card data is processed directly on the payment processor’s audited vault and never stored on your web server, protecting you from security liabilities."
+   },
+   {
+    "q": "Can you migrate our existing store data (products, customers, order history) without downtime?",
+    "a": "Yes. We execute seamless database migrations transferring thousands of SKUs, customer accounts, past order histories, and SEO redirect maps. We run comprehensive staging synchronizations to ensure zero downtime or lost customer data during cutover."
+   },
+   {
+    "q": "Can the store support multiple currencies and international shipping rules?",
+    "a": "Yes. We configure automatic geo-IP currency detection, dynamic real-time exchange rate updates, and automated international shipping calculation based on weight and destination country, complete with localized tax and customs calculation."
+   },
+   {
+    "q": "How do you handle abandoned cart recovery and automated email sequences?",
+    "a": "We integrate automated abandoned cart recovery pipelines (via Klaviyo, Mailchimp, or native webhooks) that trigger personalized email/SMS reminders with dynamic cart link restoration, recovering up to 15-20% of previously lost transactions."
+   },
+   {
+    "q": "What is the typical timeline to design and launch an enterprise e-commerce store?",
+    "a": "A standard bespoke e-commerce store with up to 100 products typically requires 4 to 6 weeks. Complex enterprise stores featuring thousands of SKUs, custom ERP synchronization, and B2B wholesale tiers typically range between 6 to 10 weeks."
+   }
+  ],
+  "extra": [
+   "PURPOSE-BUILT ARCHETYPE: STOREFRONT COMMERCE FUNNEL ENGINE",
+   "### Specialized Offerings & Service Framework",
+   "Enterprise Ready • SLA Guaranteed",
+   "HIGH CONVERSION"
+  ],
+  "processTitle": "Our 4-Stage E-Commerce Engineering Framework",
+  "ctaTitle": "Scale Your E-Commerce Revenue with Sarira IT",
+  "ctaText": "Book an e-commerce architecture session with our senior digital commerce specialists. Let's discuss your catalog, checkout optimization, and growth roadmap."
+ },
+ "mobile-apps": {
+  "slug": "mobile-apps",
+  "title": "Mobile Apps",
+  "tagline": "Native iOS, native Android, and cross-platform mobile applications engineered for silky-smooth 60 FPS performance, offline reliability, and delightful user experiences.",
+  "offerings": [
+   {
+    "name": "Native iOS Application Development",
+    "desc": "High-performance applications written specifically for Apple iOS using Swift and SwiftUI, maximizing access to device hardware and Apple ecosystem capabilities.",
+    "includes": "Swift / SwiftUI native codebase, Apple Pay one-touch payments, biometric FaceID / TouchID authentication, push notifications via APNs, and WatchOS/iPadOS adaptability.",
+    "bestFor": "Fintech banking apps, premium consumer lifestyle apps, healthcare monitoring tools, and luxury brand retail applications.",
+    "meta": [
+     "iOS Swift",
+     "Android Kotlin",
+     "Flutter Cross-Platform"
+    ]
+   },
+   {
+    "name": "Native Android Application Development",
+    "desc": "Dedicated Android applications built with Kotlin and Jetpack Compose, optimized to run flawlessly across thousands of diverse Android device configurations.",
+    "includes": "Kotlin / Jetpack Compose codebase, Google Pay integration, responsive layouts across diverse screen sizes, biometric security, and offline SQLite synchronization.",
+    "bestFor": "Mass consumer mobile services, logistics and field technician tools, emerging market utilities, and hardware-connected smart device apps.",
+    "meta": [
+     "iOS Swift",
+     "Android Kotlin",
+     "Flutter Cross-Platform"
+    ]
+   },
+   {
+    "name": "Cross-Platform Hybrid Apps (Flutter & React Native)",
+    "desc": "Cost-effective, rapid-deployment mobile applications built from a single unified codebase that compiles to native iOS and Android apps simultaneously.",
+    "includes": "Single shared codebase for iOS & Android, native hardware bridge access (camera, GPS, accelerometer), hot-reload development efficiency, and unified UI component libraries.",
+    "bestFor": "Startups launching MVPs on both app stores simultaneously, retail customer apps, social communities, and corporate internal mobile tools.",
+    "meta": [
+     "iOS Swift",
+     "Android Kotlin",
+     "Flutter Cross-Platform"
+    ]
+   },
+   {
+    "name": "Enterprise Workflow & Workforce Management Apps",
+    "desc": "Internal corporate mobile tools that empower mobile workforces, field service engineers, and warehouse personnel with real-time operational data.",
+    "includes": "Offline-first local data caching with conflict resolution, camera barcode/QR scanner SDKs, digital signature capture, and role-based mobile security.",
+    "bestFor": "Field equipment inspections, delivery driver routing, warehouse inventory audits, and construction site progress reporting.",
+    "meta": [
+     "iOS Swift",
+     "Android Kotlin",
+     "Flutter Cross-Platform"
+    ]
+   },
+   {
+    "name": "On-Demand Service & Booking Mobile Apps",
+    "desc": "Interactive dual-app ecosystems (Customer App + Service Provider App) featuring live GPS tracking, instant scheduling, and in-app automated billing.",
+    "includes": "Live interactive map tracking, automated dispatch algorithm, in-app wallet and credit card processing, push notification alerts, and customer rating reviews.",
+    "bestFor": "On-demand ride hailing, home cleaning and maintenance booking, food and grocery courier delivery, and emergency roadside assistance.",
+    "meta": [
+     "iOS Swift",
+     "Android Kotlin",
+     "Flutter Cross-Platform"
+    ]
+   },
+   {
+    "name": "Customer Loyalty & Mobile Commerce Apps",
+    "desc": "Branded retail mobile applications designed to incentivize repeat store visits through digital loyalty stamps, exclusive discounts, and mobile order-ahead.",
+    "includes": "Digital barcode loyalty card for in-store scanning, reward point balances with tier ladders, order-ahead menu, and targeted push notification triggers.",
+    "bestFor": "Restaurant and coffee shop chains, retail fashion boutiques, fitness gym chains, and entertainment venues.",
+    "meta": []
+   }
+  ],
+  "process": [
+   {
+    "title": "Mobile Product Architecture & Interactive Wireframes",
+    "desc": "We define core user personas, screen interaction flows, hardware integration requirements, and create clickable Figma prototypes for user testing."
+   },
+   {
+    "title": "Native / Cross-Platform Frontend Development",
+    "desc": "Our mobile engineers craft fluid 60fps UI screens in Swift, Kotlin, or Flutter, adhering strictly to Apple HIG and Google Material Design 3 guidelines."
+   },
+   {
+    "title": "Backend API & Real-Device Matrix QA",
+    "desc": "We integrate secure cloud APIs, set up encrypted local SQLite storage, and run automated testing across 50+ real physical iOS and Android devices."
+   },
+   {
+    "title": "App Store Deployment & Post-Launch Telemetry",
+    "desc": "We manage App Store and Google Play approval submissions, configure crash analytics (Firebase/Sentry), and support post-launch feature releases."
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Should we build a Native app (Swift/Kotlin) or Cross-Platform (Flutter/React Native)?",
+    "a": "For most commercial and consumer applications, modern cross-platform frameworks like Flutter or React Native are ideal—they offer near-native 60fps performance and cut engineering costs and timelines by up to 40% by maintaining a unified codebase. If your application demands intensive 3D gaming, complex low-level Bluetooth hardware streaming, or AR, native Swift/Kotlin is recommended."
+   },
+   {
+    "q": "Do you handle the App Store and Google Play submission and approval process?",
+    "a": "Yes. We manage the entire store submission process—including preparing App Store screenshots, privacy nutrition labels, terms of service compliance, developer account setup, beta testing via TestFlight, and resolving any technical review inquiries until your app is live."
+   },
+   {
+    "q": "Can the mobile app work offline when users have no internet connection?",
+    "a": "Yes. We build offline-first mobile architectures utilizing encrypted local SQLite or Realm databases. Users can view cached content and continue performing actions offline; once connection is restored, the app automatically syncs changes to the cloud with conflict resolution."
+   },
+   {
+    "q": "How do you protect sensitive user data on mobile devices?",
+    "a": "We enforce bank-grade mobile security: biometric authentication (FaceID/Fingerprint), encrypted Keychain/Keystore token storage, certificate pinning to prevent Man-in-the-Middle (MitM) attacks, and strict API token expiration protocols."
+   },
+   {
+    "q": "Can the mobile app connect to our existing web platform and database?",
+    "a": "Yes. Our engineers build secure, documented RESTful or GraphQL APIs that connect seamlessly with your existing web applications, ERPs, CRM systems, and cloud databases, ensuring real-time bidirectional synchronization between web and mobile users."
+   },
+   {
+    "q": "What is the typical timeline and cost structure for a mobile app project?",
+    "a": "A standard Minimum Viable Product (MVP) mobile app typically takes 8 to 12 weeks from initial UX wireframes to App Store launch. Complex enterprise applications with live tracking, video calling, or payment systems typically require 12 to 16 weeks."
+   }
+  ],
+  "extra": [
+   "PURPOSE-BUILT ARCHETYPE: NATIVE HANDSET OS DECK",
+   "### Specialized Offerings & Service Framework",
+   "Enterprise Ready • SLA Guaranteed",
+   "iOS Swift",
+   "Android Kotlin",
+   "Flutter Cross-Platform"
+  ],
+  "processTitle": "Our 4-Stage Mobile App Engineering Lifecycle",
+  "ctaTitle": "Build a Market-Leading Mobile App with Sarira IT",
+  "ctaText": "Schedule a mobile architecture workshop with our principal engineers. Let's discuss your feature roadmap, technology selection, and launch timeline."
+ },
+ "google-ads": {
+  "slug": "google-ads",
+  "title": "Google Ads",
+  "tagline": "High-intent search engine marketing, Google Shopping, Performance Max campaigns, and YouTube video ads engineered to capture ready-to-buy commercial search intent.",
+  "offerings": [
+   {
+    "name": "High-Intent Google Search Advertising Campaigns",
+    "desc": "Precision text ad campaigns displayed at the exact moment prospects search Google for specific commercial solutions, product models, or emergency services.",
+    "includes": "Target ROAS / Target CPA smart bidding strategies, comprehensive negative keyword master lists, responsive search ads (RSAs), and sitelink/callout extensions.",
+    "bestFor": "Commercial contractors, legal and medical practices, B2B software vendors, and high-urgency local services.",
+    "meta": [
+     "Sponsored Ad Preview",
+     "High-Intent Google Search Advertising Campaigns | Sarira IT",
+     "sarirait.com/ads • Quality Score: 10/10"
+    ]
+   },
+   {
+    "name": "Google Display Network & Dynamic Remarketing",
+    "desc": "Visual banner advertising across over 3 million websites and mobile apps, re-engaging past visitors and expanding brand awareness across the web.",
+    "includes": "HTML5 responsive display ads, custom intent audiences, URL-specific remarketing lists, frequency capping to prevent ad fatigue, and placements exclusion filters.",
+    "bestFor": "Ecommerce retargeting, long-cycle B2B brand awareness, event registration promotions, and consumer brand expansion.",
+    "meta": [
+     "Sponsored Ad Preview",
+     "Google Display Network & Dynamic Remarketing | Sarira IT",
+     "sarirait.com/ads • Quality Score: 10/10"
+    ]
+   },
+   {
+    "name": "Google Shopping & Performance Max (PMax) Campaigns",
+    "desc": "Automated, AI-driven retail campaigns that showcase product imagery, pricing, ratings, and store availability directly inside Google search results and across Google channels.",
+    "includes": "Google Merchant Center feed optimization, custom product label segmentation, asset group creation with lifestyle imagery, and Target ROAS bidding calibrations.",
+    "bestFor": "Online retail stores, multi-category ecommerce catalogs, consumer electronic stores, and fashion brands.",
+    "meta": [
+     "Sponsored Ad Preview",
+     "Google Shopping & Performance Max (PMax) Campaigns | Sarira IT",
+     "sarirait.com/ads • Quality Score: 10/10"
+    ]
+   },
+   {
+    "name": "YouTube Video Advertising & Brand Storytelling",
+    "desc": "Engaging skippable and non-skippable video ads displayed before, during, or after YouTube videos, reaching targeted audiences on the world's second-largest search engine.",
+    "includes": "TrueView in-stream skippable ads, non-skippable 15-second bumpers, custom video action campaigns with shopping cards, and channel-level placement exclusions.",
+    "bestFor": "Product demonstrations, customer story showcases, app download promotions, and broad consumer brand building.",
+    "meta": [
+     "Sponsored Ad Preview",
+     "YouTube Video Advertising & Brand Storytelling | Sarira IT",
+     "sarirait.com/ads • Quality Score: 10/10"
+    ]
+   },
+   {
+    "name": "Google Universal App Campaigns (UAC)",
+    "desc": "Automated mobile app marketing campaigns designed to drive installs and high-value in-app actions across Google Search, Google Play, YouTube, and the Display Network.",
+    "includes": "Deep-link mobile app integrations, in-app event conversion tracking (signups, purchases, levels), creative asset performance grading, and localized Play Store targeting.",
+    "bestFor": "Mobile game launches, fintech and banking apps, on-demand service delivery apps, and utility software tools.",
+    "meta": [
+     "Sponsored Ad Preview",
+     "Google Universal App Campaigns (UAC) | Sarira IT",
+     "sarirait.com/ads • Quality Score: 10/10"
+    ]
+   },
+   {
+    "name": "Local Services & Google Maps Lead Campaigns",
+    "desc": "Hyper-local search ads and Google Screened/Google Guaranteed badges that place your local business at the absolute top of search results and Google Maps queries.",
+    "includes": "Google Guaranteed badge verification assistance, pay-per-lead phone call billing, Google Maps sponsored pins, and live call recording integration.",
+    "bestFor": "HVAC contractors, emergency plumbers, personal injury attorneys, dental clinics, and local automotive mechanics.",
+    "meta": [
+     "Sponsored Ad Preview",
+     "Local Services & Google Maps Lead Campaigns | Sarira IT",
+     "sarirait.com/ads • Quality Score: 10/10"
+    ]
+   }
+  ],
+  "process": [
+   {
+    "title": "Account Audit & Commercial Keyword Architecture",
+    "desc": "We analyze historical search queries, negative keyword gaps, competitor bidding strategies, and build structured commercial intent ad groups."
+   },
+   {
+    "title": "High-Converting Ad Copy & Dedicated Landing Pages",
+    "desc": "Our team writes compelling responsive search ads with dynamic extensions and builds dedicated, fast-loading landing pages optimized for maximum Quality Score."
+   },
+   {
+    "title": "Server-Side Conversion Tracking & Launch",
+    "desc": "We deploy Google Tag Manager with Enhanced Conversions and CRM offline conversion tracking to feed accurate data directly into Google's Smart Bidding AI."
+   },
+   {
+    "title": "Weekly Search Term Pruning & Bid Optimization",
+    "desc": "We execute weekly negative keyword scrubs, reallocate budget to top-performing keyword clusters, and scale profitable campaign segments."
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What is the recommended minimum monthly ad spend to work with your Google Ads team?",
+    "a": "We typically manage ad budgets starting at $2,500 per month up to $100,000+ per month. This budget ensures adequate click volume and conversion data for Google’s machine learning algorithms to optimize effectively."
+   },
+   {
+    "q": "Who pays Google directly for the advertising budget?",
+    "a": "You pay Google directly. We link your company’s credit card or invoicing line of credit directly into your Google Ads account. You retain 100% administrative ownership and transparency over your ad spend at all times."
+   },
+   {
+    "q": "How do you prevent our budget from being wasted on broad, irrelevant search queries?",
+    "a": "We primarily utilize Exact Match and Phrase Match keyword structures alongside negative keyword lists containing hundreds of excluded terms. We also conduct weekly search query audits to block unwanted searches immediately."
+   },
+   {
+    "q": "What is Quality Score and why does it matter for our ad costs?",
+    "a": "Google's Quality Score (rated 1 to 10) measures how relevant your keyword, ad copy, and landing page are to the searcher. A high Quality Score (8-10) earns you a significant discount on cost-per-click (CPC) and higher ad positioning above competitors."
+   },
+   {
+    "q": "Can you track offline sales and CRM deals back to specific Google Ads clicks?",
+    "a": "Yes. We implement Google Click ID (GCLID) capture on your web forms and configure automated offline conversion imports from your CRM. When a lead closes weeks later, Google Ads registers the exact revenue value, training the AI to target higher-value buyers."
+   },
+   {
+    "q": "How quickly can we expect to see results from Google Ads campaigns?",
+    "a": "Unlike organic SEO which takes months to compound, Google Search ads begin driving qualified traffic the moment campaigns are approved (usually within 24 to 48 hours). The bidding algorithms typically reach peak conversion efficiency within 2 to 4 weeks of data learning."
+   }
+  ],
+  "extra": [
+   "PURPOSE-BUILT ARCHETYPE: PPC SEARCH PREVIEW & BIDDING COCKPIT",
+   "### Specialized Offerings & Service Framework",
+   "Enterprise Ready • SLA Guaranteed"
+  ],
+  "processTitle": "Our 4-Stage Google Ads Optimization Engine",
+  "ctaTitle": "Maximize Your Return on Ad Spend with Sarira IT",
+  "ctaText": "Request a free Google Ads account audit from our certified senior PPC specialists. We will identify wasted spend, review your Quality Scores, and map out a high-ROAS scaling roadmap."
+ },
+ "social-media-marketing": {
+  "slug": "social-media-marketing",
+  "title": "Social Media Marketing",
+  "tagline": "Data-backed organic growth, high-converting paid social campaigns, thumb-stopping visual creative, and dedicated community management across major platforms.",
+  "offerings": [
+   {
+    "name": "Organic Social Media Management & Community Building",
+    "desc": "Strategic ongoing curation, publishing, and active follower engagement that turns passive social audiences into passionate brand advocates.",
+    "includes": "Monthly editorial calendars, daily comment/DM monitoring, platform-tailored hashtag research, profile bio optimization, and sentiment reporting.",
+    "bestFor": "B2C consumer brands, B2B thought leaders on LinkedIn, local retail businesses, and tech startups building community trust.",
+    "meta": [
+     "🔥",
+     "VIRAL AUDIENCE STREAM"
+    ]
+   },
+   {
+    "name": "Paid Social Media Performance Campaigns (Meta & LinkedIn)",
+    "desc": "High-ROI paid advertising campaigns executed across Meta (Facebook & Instagram), LinkedIn, TikTok, and X to acquire qualified leads and direct sales.",
+    "includes": "Conversion API (CAPI) server tracking, custom lookalike audience modeling, A/B creative testing, automated budget scaling, and weekly ROAS dashboards.",
+    "bestFor": "Ecommerce customer acquisition, B2B enterprise lead generation on LinkedIn, event registrations, and app install campaigns.",
+    "meta": [
+     "🔥",
+     "VIRAL AUDIENCE STREAM"
+    ]
+   },
+   {
+    "name": "Social Creative Production (Reels, Carousels & Motion)",
+    "desc": "Thumb-stopping graphic design, dynamic multi-slide educational carousels, and engaging short-form vertical videos engineered to maximize platform dwell time.",
+    "includes": "Figma-designed carousels with swipe cues, animated After Effects video snippets, brand-consistent visual templates, and vertical 9:16 reels.",
+    "bestFor": "Industry educational breakdowns, product feature reveals, customer milestone celebrations, and trending topic commentary.",
+    "meta": [
+     "🔥",
+     "VIRAL AUDIENCE STREAM"
+    ]
+   },
+   {
+    "name": "Influencer Partnerships & Creator Collaborations",
+    "desc": "End-to-end influencer matchmaking, contracting, brief management, and campaign execution with authentic creators who command niche authority.",
+    "includes": "Audience authenticity vetting, legal creator contracts, creative briefs with key talking points, tracking affiliate links, and paid whitelisting ads.",
+    "bestFor": "Consumer product launches, beauty and fashion reviews, tech gadget unboxings, and specialized B2B software endorsements.",
+    "meta": [
+     "🔥",
+     "VIRAL AUDIENCE STREAM"
+    ]
+   },
+   {
+    "name": "Social Listening, Reputation & Sentiment Monitoring",
+    "desc": "Real-time monitoring of social media mentions, brand sentiment, competitor discussions, and emerging industry trends across the web.",
+    "includes": "Real-time keyword alerts, competitor share-of-voice benchmarking, sentiment analysis reporting, and proactive crisis response playbooks.",
+    "bestFor": "Publicly traded corporations, high-growth startups, hospitality chains, and brands navigating public PR transitions.",
+    "meta": [
+     "🔥",
+     "VIRAL AUDIENCE STREAM"
+    ]
+   },
+   {
+    "name": "Omnichannel Social Analytics & Performance Attribution",
+    "desc": "Comprehensive data dashboards connecting social engagement metrics to actual pipeline revenue, qualified leads, and bottom-line customer lifetime value.",
+    "includes": "Executive Looker Studio dashboards, multi-touch attribution modeling, customer acquisition cost (CAC) tracking, and monthly strategic review presentations.",
+    "bestFor": "C-suite executive reporting, marketing budget allocation reviews, investor updates, and campaign optimization meetings.",
+    "meta": []
+   }
+  ],
+  "process": [
+   {
+    "title": "Social Audit & Competitive Benchmarking",
+    "desc": "We analyze your existing channels, competitor strengths, audience demographics, and establish target content pillars and brand voice guidelines."
+   },
+   {
+    "title": "Editorial Calendar & High-Fidelity Creative",
+    "desc": "Our team drafts monthly content calendars featuring custom graphics, motion animations, carousel decks, and persuasive copy for stakeholder approval."
+   },
+   {
+    "title": "Coordinated Publishing & Community Interaction",
+    "desc": "We schedule posts during peak audience engagement windows, actively respond to inquiries, monitor brand mentions, and drive conversational dialogue."
+   },
+   {
+    "title": "Performance Optimization & Commercial Attribution",
+    "desc": "We track click-through rates, follower velocity, and conversion attribution, adjusting content angles bi-weekly based on algorithmic performance."
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Which social platforms are most effective for B2B vs B2C organizations?",
+    "a": "For B2B companies, LinkedIn and YouTube deliver the highest commercial ROI through executive networking, case studies, and thought leadership. For B2C and e-commerce brands, Instagram, TikTok, and Facebook dominate in visual storytelling, customer reviews, and direct social commerce conversions."
+   },
+   {
+    "q": "How often should our organization be posting on social media?",
+    "a": "Quality and consistency always trump sheer volume. We recommend 3 to 4 meticulously researched, high-value posts per week on LinkedIn and 4 to 5 dynamic posts and stories on Instagram, ensuring every post commands attention rather than cluttering feeds."
+   },
+   {
+    "q": "Do we get to review and approve content before it gets published?",
+    "a": "Yes, 100%. We provide a collaborative 30-day content calendar containing all finalized graphics, video animations, and copy at least one week in advance of each publishing cycle. Nothing goes live without your team's explicit sign-off."
+   },
+   {
+    "q": "Can you ghostwrite thought leadership posts for our founder and executive team?",
+    "a": "Yes. Our executive ghostwriting service conducts brief monthly discovery interviews with your leadership to extract proprietary insights, turning them into compelling, authentic LinkedIn articles and commentary that enhance executive authority."
+   },
+   {
+    "q": "How do you measure social media marketing ROI beyond vanity likes and comments?",
+    "a": "We install custom UTM tracking parameters across all links to track how social traffic navigates your website, signs up for webinars, downloads whitepapers, and completes contact forms, giving you clear visibility into pipeline generation."
+   },
+   {
+    "q": "What is the minimum contract length for your social media marketing services?",
+    "a": "We recommend a minimum 3-to-6 month engagement. Social media algorithms require consistent publishing cadence and data accumulation to reward accounts with compounding organic reach and sustained audience trust."
+   }
+  ],
+  "extra": [
+   "PURPOSE-BUILT ARCHETYPE: VIRAL STREAM & REEL DECK",
+   "### Specialized Offerings & Service Framework",
+   "Enterprise Ready • SLA Guaranteed",
+   "🔥",
+   "VIRAL AUDIENCE STREAM"
+  ],
+  "processTitle": "Our 4-Stage Social Growth Framework",
+  "ctaTitle": "Elevate Your Social Media Presence with Sarira IT",
+  "ctaText": "Schedule a social media strategy consultation with our growth specialists to review your channels, identify untapped audiences, and accelerate your commercial reach."
+ },
+ "lead-generation": {
+  "slug": "lead-generation",
+  "title": "Lead Generation",
+  "tagline": "Engineered multi-channel lead funnels, outbound B2B prospecting pipelines, high-converting lead capture systems, and automated lead qualification mechanisms.",
+  "offerings": [
+   {
+    "name": "Inbound Lead Generation & Content Funnel Systems",
+    "desc": "Systematic marketing funnels that attract targeted commercial prospects through high-value content assets, qualifying their intent and capturing verified contact details.",
+    "includes": "Gated resource delivery engines, progressive form fields that reduce friction, automated nurture drip triggers, and instant lead notification webhooks.",
+    "bestFor": "B2B SaaS companies, corporate training programs, professional service firms, and financial planning consultancies.",
+    "meta": [
+     "02"
+    ]
+   },
+   {
+    "name": "Outbound B2B Multi-Touch Prospecting Systems",
+    "desc": "Precision-targeted cold outreach infrastructure combining verified executive contact intelligence, multi-channel cadences (Email + LinkedIn), and personalized messaging.",
+    "includes": "Secondary domain setup with DKIM/SPF/DMARC warming, hyper-personalized email & LinkedIn message sequences, CRM sync, and positive reply alerts.",
+    "bestFor": "Enterprise software sales, high-value professional services, commercial real estate, and B2B vendor partnerships.",
+    "meta": [
+     "03"
+    ]
+   },
+   {
+    "name": "Dedicated High-Conversion Paid Landing Page Ecosystems",
+    "desc": "Fast-loading, distraction-free landing page networks built to convert paid traffic from Google, Meta, and LinkedIn into sales inquiries at scale.",
+    "includes": "Sub-800ms page load speeds, multi-step interactive lead qualification forms, dynamic text replacement matching search queries, and CRM webhook routing.",
+    "bestFor": "High-budget Google Search and Display ad campaigns, seasonal product promotions, webinars, and localized service promotions.",
+    "meta": [
+     "04"
+    ]
+   },
+   {
+    "name": "High-Value Lead Magnet & Calculator Funnels",
+    "desc": "Custom interactive tools such as ROI calculators, assessment quizzes, pricing estimators, and industry benchmarks that capture leads through active utility.",
+    "includes": "Interactive JavaScript calculators, custom PDF scorecard generation, automated email delivery of personalized results, and CRM custom field tagging.",
+    "bestFor": "Mortgage and loan calculators, solar energy savings estimators, SaaS ROI models, and corporate digital maturity assessments.",
+    "meta": [
+     "05"
+    ]
+   },
+   {
+    "name": "Account-Based Marketing (ABM) for Enterprise Accounts",
+    "desc": "Hyper-personalized marketing campaigns tailored specifically to a curated list of high-value target enterprise accounts and buying committees.",
+    "includes": "IP-based account identification, personalized landing pages with company logo & name, tailored content dossiers, and coordinated sales rep enablement.",
+    "bestFor": "Companies pursuing 6-figure enterprise contracts, mission-critical hardware vendors, and specialized corporate consultants.",
+    "meta": [
+     "06"
+    ]
+   },
+   {
+    "name": "Automated Lead Scoring, Enrichment & CRM Routing",
+    "desc": "Automated data workflows that score leads based on demographic fit and digital behavior, enrich profiles with company revenue and headcount, and assign them to reps.",
+    "includes": "Automatic data enrichment (company size, tech stack, funding), behavioral lead scoring rules, round-robin sales rep assignment, and Slack/SMS instant lead alerts.",
+    "bestFor": "Fast-scaling sales teams, high-volume inbound marketing funnels, and organizations with multiple specialized sales divisions.",
+    "meta": []
+   }
+  ],
+  "process": [
+   {
+    "title": "Ideal Customer Profile (ICP) & Offer Architecture",
+    "desc": "We define precise target account firmographics (revenue, headcount, geography) and construct irresistible, high-value lead magnets and consultation offers."
+   },
+   {
+    "title": "High-Converting Landing Page & Funnel Build",
+    "desc": "We build fast, frictionless landing pages featuring interactive multi-step qualification forms, social proof testimonials, and calendar integrations."
+   },
+   {
+    "title": "Multi-Channel Traffic & Outreach Orchestration",
+    "desc": "We deploy high-intent acquisition campaigns across Google Search, LinkedIn ABM ads, and verified email outreach targeting decision-makers."
+   },
+   {
+    "title": "Lead Enrichment, Scoring & CRM Handoff",
+    "desc": "Inbound leads are automatically enriched with corporate data, scored for purchase readiness, and dispatched directly into your sales team's CRM pipeline."
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What is the difference between a Marketing Qualified Lead (MQL) and a Sales Qualified Lead (SQL)?",
+    "a": "An MQL is a prospect who has engaged with your content (such as downloading a whitepaper or viewing a webinar) but may not be ready to purchase. An SQL is a pre-vetted prospect who meets your strict Ideal Customer Profile criteria (budget, authority, need, timeline) and has actively requested a demo or consultation."
+   },
+   {
+    "q": "How do you ensure that inbound leads meet our budget and authority requirements?",
+    "a": "We deploy multi-step conditional qualification forms that ask targeted questions regarding company size, current tech stack, and budget range. Prospects who do not meet your criteria are directed to alternative resources, ensuring your sales reps only speak with high-value opportunities."
+   },
+   {
+    "q": "Can your lead generation system integrate directly with our existing CRM and calendar?",
+    "a": "Yes. We configure real-time webhook integrations with Salesforce, HubSpot, Zoho, Pipedrive, Calendly, and Chilipiper. When a qualified prospect books a meeting, the contact record, deal stage, and calendar invite are created automatically in your system."
+   },
+   {
+    "q": "Do you buy contact lists or generate proprietary leads for our business?",
+    "a": "We never buy cheap, spammy scraped lists. We build customized, compliant acquisition engines that generate 100% exclusive, first-party leads who have specifically engaged with your brand and requested contact from your company."
+   },
+   {
+    "q": "What metrics do you track to evaluate campaign performance?",
+    "a": "We report on business metrics that matter: Cost Per Qualified Lead (CPQL), Lead-to-Meeting Rate, Opportunity Win Rate, Customer Acquisition Cost (CAC), and Return on Ad Spend (ROAS), reviewed during bi-weekly executive reporting meetings."
+   },
+   {
+    "q": "How quickly can we start receiving qualified leads once campaigns launch?",
+    "a": "Inbound paid search and landing page funnels typically begin delivering qualified inquiries within 7 to 10 days of campaign launch. Full-scale enterprise ABM campaigns targeting C-suite stakeholders typically see meeting cadence mature within 3 to 4 weeks."
+   }
+  ],
+  "extra": [
+   "PURPOSE-BUILT ARCHETYPE: INVERTED INBOUND FUNNEL PIPELINE",
+   "### Specialized Offerings & Service Framework",
+   "Enterprise Ready • SLA Guaranteed",
+   "01"
+  ],
+  "processTitle": "Our 4-Stage Lead Generation Blueprint",
+  "ctaTitle": "Fill Your Sales Pipeline with High-Intent Leads",
+  "ctaText": "Schedule a demand generation consultation with Sarira IT. We will analyze your customer acquisition funnel, identify leaks, and engineer a predictable lead engine."
+ },
+ "email-marketing": {
+  "slug": "email-marketing",
+  "title": "Email Marketing",
+  "tagline": "Automated lifecycle workflows, hyper-personalized drip sequences, deliverability optimization, and high-converting email campaigns that monetize your customer database.",
+  "offerings": [
+   {
+    "name": "Automated Welcome & Onboarding Sequences",
+    "desc": "Multi-part automated email sequences triggered immediately upon subscriber signup or customer purchase to deliver value and establish brand connection.",
+    "includes": "4 to 7-part automated trigger logic, conditional branching based on subscriber interaction, custom responsive HTML email templates, and conversion tracking.",
+    "bestFor": "New newsletter subscribers, software trial signups, new ecommerce customers, and community member welcomes.",
+    "meta": [
+     "✉ AUTOMATED PIPELINE STEP 02"
+    ]
+   },
+   {
+    "name": "Targeted Broadcast Newsletters & Editorial Campaigns",
+    "desc": "Regularly scheduled, high-value newsletters delivering curated industry insights, company news, case studies, and editorial thought leadership.",
+    "includes": "Responsive mobile-first layouts, dynamic personalization tags, segmentation by user preference, Litmus multi-client rendering tests, and click heatmaps.",
+    "bestFor": "B2B professional services firms, industry thought leaders, digital publishing media, and consumer brands nurturing existing fans.",
+    "meta": [
+     "✉ AUTOMATED PIPELINE STEP 03"
+    ]
+   },
+   {
+    "name": "B2B Drip Nurturing & Sales Enablement Sequences",
+    "desc": "Strategic, multi-week email drip campaigns designed to educate, overcome technical objections, and guide prospective enterprise buyers toward scheduling a sales demo.",
+    "includes": "HubSpot/ActiveCampaign automation logic, lead score escalation triggers, sales rep notification webhooks, and plain-text executive styling.",
+    "bestFor": "High-ticket enterprise software, industrial equipment manufacturing, management consulting, and commercial financing.",
+    "meta": [
+     "✉ AUTOMATED PIPELINE STEP 04"
+    ]
+   },
+   {
+    "name": "Ecommerce Behavioral Flows (Abandoned Cart & Browse)",
+    "desc": "Hyper-targeted behavioral trigger sequences that automatically reach shoppers who added items to their cart or browsed specific products without purchasing.",
+    "includes": "Dynamic product image & cart population, countdown timer scarcity bars, tiered recovery discounts, and SMS cross-channel triggers.",
+    "bestFor": "Direct-to-consumer online stores, wholesale ordering portals, and subscription commerce checkouts.",
+    "meta": [
+     "✉ AUTOMATED PIPELINE STEP 05"
+    ]
+   },
+   {
+    "name": "Transactional & System Notification Emails",
+    "desc": "Mission-critical system-generated emails including order confirmations, shipping updates, password resets, and digital invoices engineered for 99.9% inbox placement.",
+    "includes": "Dedicated transactional IP infrastructure, dynamic JSON payload templating, order tracking button integrations, and dark mode compatibility.",
+    "bestFor": "SaaS account management, ecommerce shipping confirmations, financial transaction receipts, and booking confirmation notices.",
+    "meta": [
+     "✉ AUTOMATED PIPELINE STEP 06"
+    ]
+   },
+   {
+    "name": "List Hygiene, Deliverability & Re-Engagement Campaigns",
+    "desc": "Technical infrastructure audits and win-back campaigns designed to clean unengaged subscribers, repair sender reputation, and maintain inbox delivery.",
+    "includes": "DNS authentication verification, spam trap removal, automated sunset policy logic, domain warming schedules, and Google/Yahoo bulk-sender compliance.",
+    "bestFor": "Organizations experiencing sudden inbox placement drops, lists with open rates below 15%, and companies preparing for high-volume seasonal sales.",
+    "meta": []
+   }
+  ],
+  "process": [
+   {
+    "title": "Deliverability & Infrastructure Audit",
+    "desc": "We inspect your sender domain reputation, authenticate DKIM/SPF/DMARC records, clean stale subscriber contacts, and benchmark historical metrics."
+   },
+   {
+    "title": "Customer Journey Mapping & Segmentation",
+    "desc": "We map out high-value lifecycle touchpoints (Welcome, Cart Abandonment, Post-Purchase, Win-back) and build precise behavioral audience filters."
+   },
+   {
+    "title": "Responsive Template Design & Persuasive Copy",
+    "desc": "Our designers and copywriters craft conversion-focused, mobile-responsive HTML email templates with compelling subject lines and preview text."
+   },
+   {
+    "title": "Automated Flow Deployment & A/B Testing",
+    "desc": "We launch automated triggers, conduct rigorous split tests on subject lines, send times, and discount incentives, continuously optimizing open and click rates."
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Which email marketing platform (ESP) do you recommend for our business?",
+    "a": "For e-commerce and retail brands, Klaviyo is the industry gold standard due to its deep two-way integration with Shopify and WooCommerce. For B2B organizations, HubSpot and ActiveCampaign excel in complex CRM pipeline automation and lead scoring. We can also optimize your existing platform seamlessly."
+   },
+   {
+    "q": "How do you prevent our marketing emails from ending up in the Gmail spam or promotions tab?",
+    "a": "We enforce strict deliverability protocols: setting up custom authenticated sender domains (DKIM, SPF, DMARC), maintaining healthy text-to-image ratios, suppressing unengaged contacts through sunset policies, and warming up sending volume gradually to build trust with ISPs."
+   },
+   {
+    "q": "What is the difference between email campaigns and automated email flows?",
+    "a": "Campaigns are one-time broadcasts sent to a specific list at a scheduled date (like a seasonal sale or product launch). Automated flows are evergreen sequences triggered automatically by user actions (like signing up, abandoning a cart, or making a purchase), running 24/7 in the background."
+   },
+   {
+    "q": "Can you migrate our email subscribers and historical data from our old provider?",
+    "a": "Yes. We execute seamless, compliant list migrations—transferring subscriber tags, past engagement history, suppression lists, and custom profile properties while preserving your hard-earned sender reputation."
+   },
+   {
+    "q": "How do you handle privacy regulations like GDPR and CAN-SPAM?",
+    "a": "We strictly adhere to global privacy mandates by incorporating clear single or double opt-in consent checkboxes, visible physical business address footers, frictionless one-click unsubscribe links, and automated data deletion workflows."
+   },
+   {
+    "q": "How quickly can we expect to see an increase in email-generated revenue?",
+    "a": "Core automated flows like Welcome Series and Abandoned Cart funnels often generate measurable revenue within 48 to 72 hours of launch. Comprehensive list segmentation and deliverability improvements yield compounding revenue growth within 30 to 60 days."
+   }
+  ],
+  "extra": [
+   "PURPOSE-BUILT ARCHETYPE: AUTOMATED DRIP SEQUENCE TREE",
+   "### Specialized Offerings & Service Framework",
+   "Enterprise Ready • SLA Guaranteed",
+   "✉ AUTOMATED PIPELINE STEP 01"
+  ],
+  "processTitle": "Our 4-Stage Email Engineering Framework",
+  "ctaTitle": "Unlock Predictable Revenue from Your Email List",
+  "ctaText": "Schedule an email audit with Sarira IT's retention marketing experts. We will analyze your deliverability, identify lost revenue in your funnels, and construct high-converting lifecycle flows."
+ },
+ "crm-solutions": {
+  "slug": "crm-solutions",
+  "title": "CRM Solutions",
+  "tagline": "Bespoke Customer Relationship Management (CRM) architectures, multi-stage sales pipelines, automated follow-ups, and customer 360-degree data centralization.",
+  "offerings": [
+   {
+    "name": "Multi-Stage Visual Sales Pipeline & Deal Management",
+    "desc": "Intuitive drag-and-drop Kanban pipelines that visualize deal progression from initial qualification to final contract signing with stage probabilities.",
+    "includes": "Drag-and-drop Kanban deal boards, multiple pipeline views per product line, weighted revenue forecasting, deal rotting alerts for neglected leads, and win/loss analytics.",
+    "bestFor": "B2B enterprise sales teams, commercial real estate brokers, IT project service bidding, and capital equipment sales.",
+    "meta": [
+     "RELATIONSHIP NODE 02"
+    ]
+   },
+   {
+    "name": "Automated Follow-Ups & Task Trigger Engines",
+    "desc": "Intelligent CRM workflow automation that automatically assigns tasks, sends follow-up emails, schedules reminder notifications, and advances deal stages.",
+    "includes": "Automated drip email triggers from sales reps, task assignment rules, stage-based SLA timers, SMS alert notifications, and automated meeting scheduling links.",
+    "bestFor": "Sales development reps (SDRs) managing high lead volume, customer onboarding specialists, and recurring contract renewal reminders.",
+    "meta": [
+     "RELATIONSHIP NODE 03"
+    ]
+   },
+   {
+    "name": "Customer Support & Helpdesk Ticketing System",
+    "desc": "Integrated customer service ticketing modules that capture inquiries across email, chat, and web forms into organized support queues with SLA tracking.",
+    "includes": "Multi-channel ticket aggregation, automated SLA countdown timers, canned macro responses, customer satisfaction (CSAT) surveys, and internal agent private notes.",
+    "bestFor": "SaaS software customer support, ecommerce post-purchase assistance, warranty claims processing, and IT internal service desks.",
+    "meta": [
+     "RELATIONSHIP NODE 04"
+    ]
+   },
+   {
+    "name": "Integrated Marketing Automation & Lead Scoring",
+    "desc": "Direct synchronization between marketing campaigns and sales teams, scoring lead activity and automatically triggering sales calls when buyer intent spikes.",
+    "includes": "Behavioral point-based lead scoring, marketing campaign attribution reporting, dynamic segmentation lists, and automated marketing-to-sales handoff notifications.",
+    "bestFor": "Companies running multi-channel digital marketing, enterprise sales funnels with long consideration periods, and subscription software marketing.",
+    "meta": [
+     "RELATIONSHIP NODE 05"
+    ]
+   },
+   {
+    "name": "Executive Sales Forecasting & BI Revenue Reports",
+    "desc": "Advanced business intelligence dashboards that convert raw sales activities into predictive revenue forecasts, rep leaderboards, and conversion trend charts.",
+    "includes": "Real-time executive dashboards, rep quota tracking leaderboards, win/loss ratio breakdowns, cohort analysis, and automated weekly PDF digest emails to leadership.",
+    "bestFor": "Board of directors meetings, quarterly sales planning reviews, executive commission calculations, and commercial capacity planning.",
+    "meta": []
+   }
+  ],
+  "process": [
+   {
+    "title": "Operational Workflow & Data Modeling",
+    "desc": "We map your sales funnel stages, customer data fields, communication channels, role-based access rules, and third-party integration points."
+   },
+   {
+    "title": "Database Architecture & Pipeline Engineering",
+    "desc": "We construct secure relational database models, visual Kanban deal stages, CPQ quote generators, and real-time interaction chronologies."
+   },
+   {
+    "title": "Telephony, Email & ERP Integration",
+    "desc": "We integrate VoIP calling, email client synchronization, billing engines, and marketing webhooks with automated task triggers."
+   },
+   {
+    "title": "Data Migration, Security Audit & User Training",
+    "desc": "We migrate legacy spreadsheets and customer records without data loss, enforce RBAC security permissions, and conduct hands-on staff training."
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Should we build a custom CRM or customize an existing platform like Salesforce or HubSpot?",
+    "a": "If you have unique operational workflows, proprietary compliance requirements, or large teams where per-user monthly SaaS fees become exorbitant ($100k+/year), building a custom proprietary CRM delivers superior ROI and zero ongoing licensing costs. If your sales model adheres to standard B2B patterns, customizing HubSpot or Zoho may offer a faster path to initial deployment."
+   },
+   {
+    "q": "Can you migrate our historical customer data and deal notes from our old spreadsheets?",
+    "a": "Yes. We execute comprehensive data cleaning, deduplication, and schema mapping to migrate your contacts, accounts, historical communications, and deals seamlessly into the new CRM without missing records or disruption."
+   },
+   {
+    "q": "How do you enforce role-based access control (RBAC) and data security?",
+    "a": "Our CRM architectures feature granular permission matrices: sales representatives can only view their assigned leads, regional managers can oversee their territory, and executive leadership has full organization-wide visibility with complete audit logs."
+   },
+   {
+    "q": "Can the CRM send automated WhatsApp messages and SMS alerts to clients?",
+    "a": "Yes. We integrate official WhatsApp Business APIs and SMS gateways (Twilio, Gupshup) to trigger automated meeting confirmations, quotation links, payment reminders, and birthday/renewal greetings directly to your clients' phones."
+   },
+   {
+    "q": "Does the CRM work on mobile devices for sales representatives on the go?",
+    "a": "Yes. All our CRM solutions feature responsive mobile interfaces or dedicated native iOS and Android mobile apps, allowing sales reps to log calls, update deal stages, and review client histories while on the road."
+   },
+   {
+    "q": "What is the typical deployment timeline for an enterprise custom CRM solution?",
+    "a": "A tailored CRM deployment typically requires 6 to 10 weeks, encompassing workflow mapping, database engineering, omnichannel communication integration, historical data migration, and thorough user onboarding."
+   }
+  ],
+  "extra": [
+   "PURPOSE-BUILT ARCHETYPE: 360° RELATIONSHIP LIFECYCLE NODE MAP",
+   "### Specialized Offerings & Service Framework",
+   "Enterprise Ready • SLA Guaranteed",
+   "RELATIONSHIP NODE 01"
+  ],
+  "processTitle": "Our 4-Stage CRM Architecture Lifecycle",
+  "ctaTitle": "Modernize Your Customer Relationship Operations",
+  "ctaText": "Schedule a CRM architecture discovery session with Sarira IT. Let's eliminate manual data entry, streamline your sales pipeline, and accelerate deal closures."
+ },
+ "erp-solutions": {
+  "slug": "erp-solutions",
+  "title": "ERP Solutions",
+  "tagline": "Comprehensive Enterprise Resource Planning (ERP) systems unifying finance, inventory, supply chain, human resources, and manufacturing in a centralized modular platform.",
+  "offerings": [
+   {
+    "name": "Financial Management, General Ledger & Accounting Module",
+    "desc": "The core financial heartbeat of the enterprise, managing multi-currency general ledgers, accounts payable/receivable, fixed assets, and financial reporting.",
+    "includes": "Multi-entity consolidation, automated bank reconciliation feeds, automated depreciation of fixed assets, multi-currency conversions, and audit-ready balance sheets.",
+    "bestFor": "Mid-market to enterprise corporations, multi-branch holding companies, international trading firms, and manufacturing operations.",
+    "meta": []
+   },
+   {
+    "name": "Inventory Control & Multi-Warehouse Tracking Module",
+    "desc": "Real-time stock tracking across multiple physical warehouses, retail locations, and transit containers with barcode scanning and automated reorder points.",
+    "includes": "Multi-location inventory tracking, barcode/RFID scanner terminal integration, automated purchase order triggers, stock transfer workflows, and cycle counting tools.",
+    "bestFor": "Wholesale distribution warehouses, retail chains, medical device distributors, and manufacturing parts inventories.",
+    "meta": []
+   },
+   {
+    "name": "Supply Chain, Vendor Management & Procurement Module",
+    "desc": "End-to-end procurement workflows managing vendor quotations, purchase orders, goods receipt inspections, and supplier performance scorecards.",
+    "includes": "Automated purchase requisition workflows, three-way matching (PO vs. Receipt vs. Invoice), supplier contract compliance, and vendor performance scoring.",
+    "bestFor": "Industrial supply chains, construction material purchasing, corporate procurement departments, and hospital supply acquisition.",
+    "meta": []
+   },
+   {
+    "name": "Manufacturing Execution, BOM & Production Planning",
+    "desc": "Industrial production control managing multi-level Bills of Materials (BOM), work center routings, production work orders, and shop-floor capacity planning.",
+    "includes": "Multi-level Bill of Materials (BOM) configurations, Gantt-chart production scheduling, shop-floor touch terminal interfaces, and machine downtime tracking.",
+    "bestFor": "Discrete manufacturing plants, food & beverage processing, electronics assembly, and custom fabrication workshops.",
+    "meta": []
+   },
+   {
+    "name": "Human Capital Management (HCM) & Payroll Processing",
+    "desc": "Complete workforce management handling employee master records, biometric attendance tracking, leave requests, automated payroll, and tax deductions.",
+    "includes": "Biometric device API integration, employee self-service leave portal, automated tax/PF/social security deductions, payslip PDF generation, and performance reviews.",
+    "bestFor": "Enterprises with 50 to 5,000+ employees, distributed corporate teams, retail shift workforces, and multi-shift industrial factories.",
+    "meta": []
+   },
+   {
+    "name": "Enterprise Business Intelligence & Operations Reporting",
+    "desc": "Cross-departmental executive analytics connecting financial metrics, production efficiency, supply chain bottlenecks, and sales volume in unified dashboards.",
+    "includes": "Drag-and-drop custom report builders, cross-module data joins, automated daily executive KPI email digests, and interactive drill-down data tables.",
+    "bestFor": "C-suite executives, board of directors, departmental general managers, and operational auditors.",
+    "meta": []
+   }
+  ],
+  "process": [
+   {
+    "title": "Business Process Mapping & Gap Analysis",
+    "desc": "We examine your procurement, warehouse, production, and accounting workflows, identifying bottlenecks and defining customized system requirements."
+   },
+   {
+    "title": "Database Schema Modeling & Custom Module Build",
+    "desc": "We architect secure relational data structures, configure double-entry accounting ledgers, multi-warehouse registers, and role-based permissions."
+   },
+   {
+    "title": "Hardware Integration & Pilot Testing",
+    "desc": "We integrate physical barcode/RFID scanners, label printers, bank APIs, and execute end-to-end operational pilot runs across all departments."
+   },
+   {
+    "title": "Data Cutover, Enterprise Go-Live & Staff Training",
+    "desc": "We migrate opening balances, vendor master files, and inventory valuations, supporting your team on-site through a flawless cutover launch."
+   }
+  ],
+  "faqs": [
+   {
+    "q": "How long does a full enterprise ERP implementation typically take?",
+    "a": "A focused modular ERP implementation (covering inventory, procurement, and accounting) typically takes 8 to 12 weeks. Comprehensive full-scale enterprise deployments involving manufacturing production schedules and custom hardware integrations range from 12 to 20 weeks."
+   },
+   {
+    "q": "Can your ERP system integrate with barcode scanners and weighing scales?",
+    "a": "Yes. Our ERP systems integrate directly with wireless handheld barcode/QR scanners, thermal label printers, automated weighing scales, and RFID gates for instant stock inwarding, pick-list verification, and dispatch validation."
+   },
+   {
+    "q": "How do you handle multi-company, multi-currency, and international operations?",
+    "a": "Our ERP architectures support multi-entity corporate structures: you can manage multiple legal subsidiaries within a single database, each with their own localized currency, tax ledgers, and automated inter-company transaction reconciliation."
+   },
+   {
+    "q": "Can we deploy the ERP on our own private cloud or on-premise servers?",
+    "a": "Yes. We offer complete deployment flexibility. We can host the ERP on your private cloud infrastructure (AWS, Google Cloud, Azure) or deploy it locally on your on-premise enterprise servers, ensuring total data privacy and regulatory compliance."
+   },
+   {
+    "q": "What happens to our historical accounting and inventory data during migration?",
+    "a": "We manage the entire data migration process: cleaning historical records, validating chart of accounts mappings, and executing trial trial-balance cutovers to guarantee that opening balances match your audited financial statements to the exact cent."
+   },
+   {
+    "q": "Do you provide on-site or remote staff training for warehouse and accounting teams?",
+    "a": "Yes. Comprehensive change management and user training are vital to ERP success. We conduct role-specific training sessions (for warehouse operators, procurement managers, accountants, and executives) with complete video documentation and operational handbooks."
+   }
+  ],
+  "extra": [
+   "PURPOSE-BUILT ARCHETYPE: OPERATIONAL PILLAR MATRIX",
+   "### Specialized Offerings & Service Framework",
+   "Enterprise Ready • SLA Guaranteed"
+  ],
+  "processTitle": "Our 4-Stage ERP Implementation Methodology",
+  "ctaTitle": "Unify Your Business Operations with Sarira IT",
+  "ctaText": "Schedule an ERP architecture discovery session with our senior enterprise solutions architects. Let's map your operational requirements, eliminate manual bottlenecks, and unify your data."
+ },
+ "billing-systems": {
+  "slug": "billing-systems",
+  "title": "Billing Systems",
+  "tagline": "Automated recurring invoicing, subscription billing engines, payment gateway integration, tax calculation compliance, and accounts receivable automation.",
+  "offerings": [
+   {
+    "name": "Automated Invoicing & Recurring Subscription Billing",
+    "desc": "Automated billing engines that generate, dispatch, and collect recurring invoices based on subscription tiers, calendar cadences, or usage consumption.",
+    "includes": "Calendar-based billing schedules (monthly/quarterly/annual), usage-based metering counters, multi-tier subscription plans, and automated customer self-service portals.",
+    "bestFor": "SaaS software subscriptions, telecommunications billing, managed IT service retainers, and utility service providers.",
+    "meta": [
+     "🔒 FINTECH LEDGER SECURED"
+    ]
+   },
+   {
+    "name": "Estimates, Quotations & Proforma Invoicing Modules",
+    "desc": "Commercial quotation and price estimation workflows allowing sales teams to create branded proposals that convert into active invoices with one click.",
+    "includes": "Interactive digital quotation web links, client one-click acceptance with e-signatures, automated conversion to tax invoices, and quote expiration alerts.",
+    "bestFor": "Custom service providers, commercial construction contractors, equipment leasing firms, and specialized consultancies.",
+    "meta": [
+     "🔒 FINTECH LEDGER SECURED"
+    ]
+   },
+   {
+    "name": "Multi-Currency Global Payment Gateway Integrations",
+    "desc": "Unified payment processing infrastructure connecting credit cards, bank direct debits (ACH/SEPA), UPI, and regional digital wallets into billing workflows.",
+    "includes": "PCI-DSS Level 1 compliant tokenization, automated credit card auto-updater mechanisms, support for 135+ global currencies, and localized checkout rails.",
+    "bestFor": "International exporters, cross-border digital service providers, global SaaS products, and multi-currency marketplaces.",
+    "meta": [
+     "🔒 FINTECH LEDGER SECURED"
+    ]
+   },
+   {
+    "name": "Automated Tax Calculation & Regulatory E-Invoicing",
+    "desc": "Real-time tax calculation engines that apply accurate regional sales tax, VAT, or GST rates based on buyer jurisdiction, generating legal e-invoices.",
+    "includes": "Automated GST / VAT / US Sales Tax rules, government e-invoicing API integration with cryptographic QR codes, and tax summary filing reports.",
+    "bestFor": "Multi-state corporate entities, international ecommerce sellers, B2B enterprises subject to mandatory government e-invoicing mandates.",
+    "meta": [
+     "🔒 FINTECH LEDGER SECURED"
+    ]
+   },
+   {
+    "name": "Accounts Receivable, Aging Reports & Collections Dunning",
+    "desc": "Automated overdue invoice follow-up workflows that track unpaid debts, calculate late interest fees, and send escalatory reminder notices to debtors.",
+    "includes": "Automated multi-step dunning reminders, dynamic AR aging summary tables (30/60/90+ days), late payment interest calculation, and debtor portal links.",
+    "bestFor": "B2B commercial suppliers, wholesale distributors, professional services firms, and equipment leasing businesses.",
+    "meta": [
+     "🔒 FINTECH LEDGER SECURED"
+    ]
+   },
+   {
+    "name": "Financial Reconciliation & Audit-Ready Ledger Reporting",
+    "desc": "Automated reconciliation modules that match incoming bank deposits and gateway settlements against open customer invoices to produce audit-ready books.",
+    "includes": "Automated bank feed reconciliation, gateway fee breakdown accounting, refund and chargeback tracking, and exportable GAAP/IFRS trial balance reports.",
+    "bestFor": "Corporate finance departments, financial controllers, external accounting audits, and venture-backed startups preparing for due diligence.",
+    "meta": []
+   }
+  ],
+  "process": [
+   {
+    "title": "Pricing Architecture & Plan Modeling",
+    "desc": "We map out your subscription tiers, usage meter parameters, overage pricing tables, currency conversion rules, and tax compliance needs."
+   },
+   {
+    "title": "Database Ledger & Calculation Engine Build",
+    "desc": "We build high-precision decimal math computation engines, automated proration algorithms, event ingestion pipelines, and PDF generation workers."
+   },
+   {
+    "title": "Gateway Tokenization & Dunning Configuration",
+    "desc": "We integrate multi-currency payment processors (Stripe, Razorpay), set up smart payment retries, webhook listeners, and self-service portals."
+   },
+   {
+    "title": "Reconciliation Testing, Security Audit & Launch",
+    "desc": "We execute simulated billing cycles, test card failure scenarios, verify PCI tokenization, and connect automated sync to your accounting software."
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Can the billing system handle both recurring subscriptions and usage-based metered charges?",
+    "a": "Yes. Our hybrid billing architectures support complex multi-component pricing models: charging a base recurring monthly subscription fee alongside dynamic usage meters (such as additional user seats, gigabytes stored, or API calls consumed) calculated at the end of each billing cycle."
+   },
+   {
+    "q": "How does automated dunning work to recover failed customer payments?",
+    "a": "When a recurring charge fails (due to expired card or insufficient funds), our smart dunning engine avoids immediate cancellation. It executes retries at optimal bank processing times over a 14-day window while sending automated email/SMS reminders with secure card update links, recovering the majority of failed transactions."
+   },
+   {
+    "q": "How do you ensure PCI-DSS security compliance?",
+    "a": "We enforce strict Level-1 PCI-DSS tokenization standards. Credit card details are entered via encrypted iframes directly hosted by certified payment processors (Stripe, Razorpay, Adyen). Your application server only stores secure customer tokens, eliminating security liabilities."
+   },
+   {
+    "q": "Can the billing system calculate localized taxes like GST, VAT, and US Sales Tax?",
+    "a": "Yes. We integrate real-time tax calculation engines (such as TaxJar, Avalara, or native tax rule tables) that determine tax rates based on the customer’s billing address and business tax exemption status, appending required tax IDs and breakdown tables to invoices."
+   },
+   {
+    "q": "Can customers manage their own billing details and download PDF tax receipts?",
+    "a": "Yes. We deploy secure, branded customer self-service billing portals where clients can review current billing cycles, update payment methods, upgrade or downgrade plans, view unbilled usage, and download official PDF tax invoices."
+   },
+   {
+    "q": "Can your billing platform synchronize transactions with accounting software like QuickBooks or Xero?",
+    "a": "Yes. We build automated synchronization webhooks that push daily invoice records, payment settlements, gateway transaction fees, and credit notes directly into your accounting platform (such as QuickBooks, Xero, NetSuite, or Tally), ensuring books are reconciled automatically."
+   }
+  ],
+  "extra": [
+   "PURPOSE-BUILT ARCHETYPE: FINTECH LEDGER VAULT",
+   "### Specialized Offerings & Service Framework",
+   "Enterprise Ready • SLA Guaranteed",
+   "🔒 FINTECH LEDGER SECURED"
+  ],
+  "processTitle": "Our 4-Stage Billing Architecture Framework",
+  "ctaTitle": "Automate Your Invoicing & Recurring Revenue",
+  "ctaText": "Schedule a billing architecture consultation with Sarira IT's monetization engineers. Let's design a flexible, scalable billing engine tailored to your pricing model."
+ },
+ "school-management": {
+  "slug": "school-management",
+  "title": "School Management",
+  "tagline": "Comprehensive educational ERP systems managing student admissions, academic records, fee collection, attendance, grading, timetables, and parent portals.",
+  "offerings": [
+   {
+    "name": "Student Admissions & Digital Enrollment Module",
+    "desc": "A paperless online enrollment portal allowing parents to register students, upload required identity and medical documents, and pay admission fees online.",
+    "includes": "Online application forms with document upload, merit list calculation engine, automated admission fee payment gateway, and entrance exam scheduling.",
+    "bestFor": "K-12 private schools, international academies, universities and colleges, and vocational training institutes.",
+    "meta": [
+     "CAMPUS MODULE 02"
+    ]
+   },
+   {
+    "name": "Student Profiles & Academic Lifecycle Records",
+    "desc": "Centralized digital dossiers maintaining permanent records of student academic history, disciplinary actions, health records, and extracurricular achievements.",
+    "includes": "Comprehensive student master records, digital document locker (birth certificates, immunization cards), disciplinary incident logs, and family sibling links.",
+    "bestFor": "School registrars, academic deans, guidance counselors, and administrative principals.",
+    "meta": [
+     "CAMPUS MODULE 03"
+    ]
+   },
+   {
+    "name": "Smart Attendance, RFID Tracking & Leave Management",
+    "desc": "Automated daily attendance logging using teacher mobile app roll calls, biometric sensors, or student RFID smart badge gates with instant parent SMS alerts.",
+    "includes": "RFID gate scanner API integration, teacher mobile attendance roll-call app, automated absent SMS triggers to parents, and monthly attendance percentage reports.",
+    "bestFor": "Primary and secondary schools, high schools, university lecture halls, and school bus boarding gates.",
+    "meta": [
+     "CAMPUS MODULE 04"
+    ]
+   },
+   {
+    "name": "Automated Fee Structuring & Online Parent Payment Portals",
+    "desc": "Modular fee management managing multi-term tuition, transport fees, lab charges, sibling discounts, and online parent fee payment portals.",
+    "includes": "Flexible fee structures (tuition, bus, hostel, exams), scholarship and sibling discount rules, online parent payment gateway, and automated late fee penalties.",
+    "bestFor": "School bursars, financial administrators, and parents seeking convenient online fee payments.",
+    "meta": [
+     "CAMPUS MODULE 05"
+    ]
+   },
+   {
+    "name": "Examination Management, Grading & Report Cards",
+    "desc": "End-to-end examination management handling exam scheduling, hall tickets, teacher marks entry, grading curve calculations, and automated report card generation.",
+    "includes": "Custom grading scale schemas (GPA, percentages, letter grades), automated rank calculations, batch report card PDF generation, and secure parent result portals.",
+    "bestFor": "Academic departments, subject teachers, school exam controllers, and parent-teacher conferences.",
+    "meta": [
+     "CAMPUS MODULE 06"
+    ]
+   },
+   {
+    "name": "Dynamic Timetable & Class Schedule Generation",
+    "desc": "Intelligent automated timetable generators that resolve complex scheduling constraints across classroom capacity, teacher availability, and subject hours.",
+    "includes": "Automated conflict-detection scheduling engine, teacher substitute assignment management, room allocation tools, and student mobile timetable views.",
+    "bestFor": "School vice-principals, academic coordinators, and department heads managing complex multi-grade scheduling.",
+    "meta": [
+     "CAMPUS MODULE 07"
+    ]
+   },
+   {
+    "name": "Parent-Teacher Communication Portal & Mobile App",
+    "desc": "Dedicated native mobile apps and web portals connecting parents directly with teachers, receiving homework updates, circulars, and event notifications.",
+    "includes": "Push notifications for school announcements, daily digital homework diaries, teacher-parent direct messaging, and school event calendar sync.",
+    "bestFor": "Parents tracking child academic progress, teachers communicating assignments, and school management broadcasting alerts.",
+    "meta": [
+     "CAMPUS MODULE 08"
+    ]
+   },
+   {
+    "name": "School Transport Fleet GPS & Library Management",
+    "desc": "Campus operational modules managing real-time GPS tracking of school buses for parents and automated barcode tracking of library book lending.",
+    "includes": "Live bus route map tracking for parents, estimated time of arrival (ETA) alerts, library barcode cataloging, and automated book return reminders.",
+    "bestFor": "School transport fleet managers, campus librarians, and concerned parents monitoring school bus commute safety.",
+    "meta": []
+   }
+  ],
+  "process": [
+   {
+    "title": "Academic Structure & Curriculum Audit",
+    "desc": "We evaluate your grade structures, fee categories, grading criteria, timetable rules, and staff permissions to configure the institution schema."
+   },
+   {
+    "title": "Database Modeling & Module Customization",
+    "desc": "We build secure student records, fee receipt generators, dynamic grade card templates, and configure payment gateway integrations."
+   },
+   {
+    "title": "Hardware Integration & Mobile App Deployment",
+    "desc": "We link biometric/RFID attendance turnstiles, bus GPS devices, and deploy customized parent/teacher apps on the App Store and Google Play."
+   },
+   {
+    "title": "Historical Data Cutover & Faculty Training",
+    "desc": "We import student databases, past academic records, and fee ledgers, conducting comprehensive on-site training for teachers and administrative staff."
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Can the school management software adapt to our specific curriculum (CBSE, ICSE, IB, Cambridge)?",
+    "a": "Yes. Our examination and gradebook modules are completely configurable. Whether your institution follows CCE grading, numeric marks, GPA scales, or narrative competency assessments required by IB and Cambridge curricula, the system generates compliant report cards."
+   },
+   {
+    "q": "How does digital fee collection work for parents?",
+    "a": "Parents can securely pay tuition, transportation, and hostel fees directly through the mobile app or web portal using UPI, credit/debit cards, or net banking. The system generates instantaneous PDF receipts, updates student ledgers, and sends an automated confirmation SMS."
+   },
+   {
+    "q": "Can teachers take student attendance easily on mobile devices?",
+    "a": "Yes. Teachers can mark class attendance in less than 30 seconds using their dedicated mobile app. Alternatively, the system can integrate with biometric thumb scanners or RFID cards at campus gates to record attendance automatically."
+   },
+   {
+    "q": "How do you protect sensitive student and financial data?",
+    "a": "We enforce bank-grade security: encrypted databases at rest and in transit (AES-256), strict role-based access control (teachers cannot view financial ledgers; accountants cannot modify exam marks), and automated daily cloud backups."
+   },
+   {
+    "q": "Can the software manage multiple branches under a single management trust?",
+    "a": "Yes. Our multi-campus architecture allows educational trusts to manage multiple schools, colleges, and preschool branches from a centralized super-admin dashboard, while keeping student records and financial ledgers compartmentalized."
+   },
+   {
+    "q": "What is the typical deployment timeline for a school management platform?",
+    "a": "A standard school rollout typically requires 4 to 8 weeks, including student data migration, custom fee structure configuration, payment gateway activation, and comprehensive hands-on training for administrative staff and teaching faculty."
+   }
+  ],
+  "extra": [
+   "PURPOSE-BUILT ARCHETYPE: MULTI-PORTAL CAMPUS ACADEMIC GRID",
+   "### Specialized Offerings & Service Framework",
+   "Enterprise Ready • SLA Guaranteed",
+   "CAMPUS MODULE 01"
+  ],
+  "processTitle": "Our 4-Stage Campus Digitization Methodology",
+  "ctaTitle": "Transform Your Campus with Sarira IT's EdTech Solutions",
+  "ctaText": "Schedule a live product demonstration with our education technology specialists. Let's explore how our campus management software can streamline operations and delight parents."
+ },
+ "real-estate-apps": {
+  "slug": "real-estate-apps",
+  "title": "Real Estate Apps",
+  "tagline": "Interactive property listing platforms, MLS/IDX synchronization, geo-spatial map search, real estate agent CRM, and digital tenancy management software.",
+  "offerings": [
+   {
+    "name": "Property Listing & MLS/IDX Feed Syndication Platforms",
+    "desc": "High-performance property marketplace web and mobile platforms that synchronize thousands of listings with regional MLS/IDX databases in real time.",
+    "includes": "Automated MLS/IDX data synchronization, high-resolution photo galleries with watermark protection, property video tour embeds, and detailed feature amenity checklists.",
+    "bestFor": "Real estate brokerages, independent property agencies, luxury property marketing firms, and regional real estate portals.",
+    "meta": [
+     "SPATIAL MLS PROPERTY ARCHITECTURE"
+    ]
+   },
+   {
+    "name": "Advanced Geo-Spatial & Interactive Map Search Portals",
+    "desc": "Interactive mapping interfaces that allow buyers to draw custom search boundaries on maps and filter properties by school districts, transit, and local amenities.",
+    "includes": "Polygon boundary search drawing tools, dynamic property pin clustering, neighborhood walkability and school district overlays, and commute time calculators.",
+    "bestFor": "Urban residential real estate, commercial leasing portals, suburban family home finders, and student housing platforms.",
+    "meta": [
+     "SPATIAL MLS PROPERTY ARCHITECTURE"
+    ]
+   },
+   {
+    "name": "Real Estate Agent & Broker Transaction Portals",
+    "desc": "Internal operational portals for brokerage leadership to manage agent commissions, track closing transactions, and monitor team sales pipelines.",
+    "includes": "Automated commission split calculation matrices, deal document compliance checklist verification, agent production leaderboards, and licensing expiry tracking.",
+    "bestFor": "Real estate brokerages, franchise property agency offices, and commercial real estate investment firms.",
+    "meta": [
+     "SPATIAL MLS PROPERTY ARCHITECTURE"
+    ]
+   },
+   {
+    "name": "Property Inquiry CRM & Automated Lead Routing",
+    "desc": "Specialized real estate CRM engines that capture inquiries from Zillow, Realtor.com, and company websites, routing them instantly to on-duty local agents.",
+    "includes": "Zillow/Realtor.com lead parsing webhooks, round-robin agent assignment rules, automated SMS inquiry confirmation, and buyer property preference matching.",
+    "bestFor": "Brokerage sales desks, high-volume real estate teams, and new property development marketing suites.",
+    "meta": [
+     "SPATIAL MLS PROPERTY ARCHITECTURE"
+    ]
+   },
+   {
+    "name": "Virtual 3D Tours, Interactive Floorplans & Media Suites",
+    "desc": "Immersive property visualization suites embedding Matterport 3D walkthroughs, architectural floorplans, and drone aerial video tours.",
+    "includes": "Matterport 3D walkthrough integration, interactive clickable room-by-room floorplans, drone video hero headers, and full-screen lightboxes.",
+    "bestFor": "Luxury home listings, new off-plan development pre-sales, commercial office leasing, and remote international investor marketing.",
+    "meta": [
+     "SPATIAL MLS PROPERTY ARCHITECTURE"
+    ]
+   },
+   {
+    "name": "Digital Tenancy Management & Online Rent Collection",
+    "desc": "Comprehensive property management software for landlords and property managers managing tenant screening, digital lease signing, and automated rent collection.",
+    "includes": "Automated recurring bank ACH rent collection, digital lease agreement generation with e-signatures, tenant maintenance ticket submission, and landlord payout ledgers.",
+    "bestFor": "Residential property managers, commercial office landlords, multi-family apartment communities, and student housing operators.",
+    "meta": []
+   }
+  ],
+  "process": [
+   {
+    "title": "Inventory Model & Buyer Journey Mapping",
+    "desc": "We analyze your property portfolio, MLS/IDX data sources, broker commission structures, and buyer acquisition funnels."
+   },
+   {
+    "title": "High-Performance UI/UX & Geospatial Mapping",
+    "desc": "Our designers craft responsive property showcase layouts, fast Mapbox spatial search filters, and interactive 3D tour integrations."
+   },
+   {
+    "title": "Lead Routing Automation & CRM Integration",
+    "desc": "We build instant WhatsApp/SMS agent dispatch pipelines, mortgage calculation engines, and digital booking token payment gateways."
+   },
+   {
+    "title": "Performance Optimization, MLS Testing & Launch",
+    "desc": "We optimize image CDN pipelines for sub-second gallery rendering, verify MLS/IDX data synchronization, and deploy across web and mobile stores."
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Can the real estate application integrate with MLS and IDX property listing feeds?",
+    "a": "Yes. We build automated MLS/IDX synchronization engines (utilizing RESO Web API and RETS standards) that continuously ingest thousands of regional property listings, photos, and price change records without causing database performance bottlenecks."
+   },
+   {
+    "q": "Can prospective buyers take 3D virtual walkthroughs of properties inside the app?",
+    "a": "Yes. We seamlessly embed interactive 3D virtual digital twins (Matterport, Kuula, 3D Vista) directly into property detail pages, allowing buyers to take immersive self-guided tours on desktop and mobile devices."
+   },
+   {
+    "q": "How quickly do real estate agents receive notifications when a buyer submits an inquiry?",
+    "a": "Within 30 seconds. Inquiries trigger real-time webhooks dispatching instant WhatsApp messages, SMS alerts, and push notifications directly to the assigned agent's phone with the property details and buyer contact info."
+   },
+   {
+    "q": "Can prospective buyers reserve properties online by paying a booking token deposit?",
+    "a": "Yes. We can integrate secure payment gateways (Stripe, Razorpay) with digital reservation agreements, allowing buyers to lock in a specific apartment or villa unit by paying a refundable or non-refundable token deposit online."
+   },
+   {
+    "q": "Do you provide dedicated portals for external brokers and channel partners?",
+    "a": "Yes. We build dedicated broker extranets where external real estate agents can register their client leads, access branded project brochures, check live unit availability, and track their commission milestone payouts transparently."
+   },
+   {
+    "q": "What is the typical development timeline for a custom real estate portal or mobile app?",
+    "a": "A custom real estate listing and lead management platform typically requires 6 to 10 weeks, encompassing geospatial map search development, 3D tour embeds, mortgage calculator integration, and agent CRM synchronization."
+   }
+  ],
+  "extra": [
+   "PURPOSE-BUILT ARCHETYPE: SPATIAL PROPERTY BLUEPRINT MATRIX",
+   "### Specialized Offerings & Service Framework",
+   "Enterprise Ready • SLA Guaranteed",
+   "SPATIAL MLS PROPERTY ARCHITECTURE"
+  ],
+  "processTitle": "Our 4-Stage PropTech Engineering Methodology",
+  "ctaTitle": "Accelerate Your Property Sales with Sarira IT",
+  "ctaText": "Schedule a PropTech discovery consultation with our software architects. Let's design an immersive real estate portal and lead routing engine that accelerates property closures."
+ },
+ "b2b-applications": {
+  "slug": "b2b-applications",
+  "title": "B2B Applications",
+  "tagline": "Bespoke B2B ordering portals, dealer management networks, vendor procurement hubs, and wholesale digital commerce engines built for complex enterprise transactions.",
+  "offerings": [
+   {
+    "name": "Wholesale Ordering Portals & Fast Bulk Entry",
+    "desc": "High-velocity B2B ecommerce portals designed for commercial buyers to place multi-thousand-item wholesale orders rapidly via SKU tables or CSV uploads.",
+    "includes": "CSV spreadsheet order upload, quick-order tabular matrix entry, custom customer catalog restrictions, minimum order quantity (MOQ) enforcement, and Net terms.",
+    "bestFor": "Wholesale apparel manufacturers, industrial fasteners and parts suppliers, medical consumable distributors, and food service suppliers.",
+    "meta": []
+   },
+   {
+    "name": "Distributor & Dealer Management Systems (DMS)",
+    "desc": "Centralized partner management software connecting manufacturers with regional distributors, managing secondary sales, stock levels, and commercial rebates.",
+    "includes": "Distributor inventory visibility, warranty registration & claims processing, sales target vs. achievement dashboards, and automated rebate credit calculation.",
+    "bestFor": "Automotive parts manufacturers, consumer electronics distribution networks, agricultural machinery, and building material brands.",
+    "meta": []
+   },
+   {
+    "name": "Vendor & Supplier Collaboration Portals",
+    "desc": "Secure collaboration extranets where raw material suppliers and third-party vendors submit competitive bids, acknowledge POs, and share quality certificates.",
+    "includes": "RFQ reverse auction bidding engines, supplier document compliance verification (ISO, insurance), advance shipping notice (ASN) submission, and invoice tracking.",
+    "bestFor": "Large manufacturing enterprises, commercial construction contractors, retail private-label sourcing, and aerospace component procurement.",
+    "meta": []
+   },
+   {
+    "name": "Account-Specific Dynamic & Tiered Pricing Engines",
+    "desc": "Complex pricing computation engines that apply negotiated customer contract rates, tiered volume discounts, and regional currency rules dynamically.",
+    "includes": "Multi-tier pricing matrix support, volume break quantity discounts, promotional contract expiration dates, customer group price overrides, and margin protection rules.",
+    "bestFor": "Industrial chemical suppliers, multi-tier tech distribution, packaging material manufacturing, and corporate contract supplies.",
+    "meta": []
+   },
+   {
+    "name": "Credit Limit, Payment Terms & Multi-Tier Approvals",
+    "desc": "Automated financial risk controls that enforce corporate credit limits, track overdue receivables, and route large enterprise orders through internal approval hierarchies.",
+    "includes": "Automated credit limit verification, Net-30/60/90 terms management, multi-level manager approval routing, and automatic credit hold triggers on past-due accounts.",
+    "bestFor": "Corporate finance teams, credit risk managers, B2B wholesale merchants, and industrial equipment leasing.",
+    "meta": []
+   },
+   {
+    "name": "B2B Customer Self-Service Dashboards & Reorder Automation",
+    "desc": "Empowering corporate clients with intuitive 24/7 self-service portals to download tax invoices, track shipments, reorder historical baskets, and manage team accounts.",
+    "includes": "One-click past order reorder buttons, PDF invoice & packing slip downloads, live shipping courier API tracking, and corporate multi-user account permission trees.",
+    "bestFor": "Repeat wholesale buyers, corporate procurement managers, restaurant supply buyers, and facility maintenance managers.",
+    "meta": []
+   }
+  ],
+  "process": [
+   {
+    "title": "Commercial Account Workflow & Contract Architecture",
+    "desc": "We analyze your dealer pricing structures, credit terms, approval tiers, product catalogs, and ERP integration endpoints."
+   },
+   {
+    "title": "High-Performance Portal UI/UX Engineering",
+    "desc": "Our designers craft frictionless dealer dashboards featuring rapid bulk SKU ordering, real-time inventory displays, and account ledger management."
+   },
+   {
+    "title": "ERP Synchronization & Approval Engine Build",
+    "desc": "We build real-time bidirectional connectors to SAP, Oracle, or Microsoft Dynamics, configuring custom approval workflows and credit limits."
+   },
+   {
+    "title": "Security Audit, Pilot Testing & Dealer Rollout",
+    "desc": "We enforce strict role-based access control, conduct end-to-end purchasing simulations with select pilot distributors, and launch enterprise-wide."
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Can the B2B portal show different prices to different distributor accounts?",
+    "a": "Yes, absolutely. The system supports multi-tier account pricing matrices. When a client or distributor logs in, all product pricing, volume tier discounts, minimum order quantities (MOQs), and payment terms dynamically reflect their specific negotiated contract."
+   },
+   {
+    "q": "Can corporate clients configure their own internal approval workflows?",
+    "a": "Yes. Corporate buyer accounts can designate company administrators, project managers, and junior buyers. Orders placed by junior team members can be held in a pending state until an authorized corporate manager reviews and signs off digitally."
+   },
+   {
+    "q": "Does the system support bulk order entry via CSV or Excel spreadsheet upload?",
+    "a": "Yes. Recognizing that B2B buyers frequently order hundreds of line items simultaneously, our portal includes instant CSV and Excel order sheet upload, validating SKUs and quantities in real time and populating the cart instantly."
+   },
+   {
+    "q": "How does credit limit management work for Net-30 and Net-60 accounts?",
+    "a": "Each client account is assigned an approved credit ceiling. During checkout, the system validates current outstanding invoices; if the new order exceeds the available credit limit, the portal prompts for payment or requires executive credit authorization."
+   },
+   {
+    "q": "Can the B2B portal integrate directly with our existing ERP or warehouse system?",
+    "a": "Yes. We build robust, secure REST and GraphQL API connectors that synchronize product catalogs, real-time stock availability, and incoming purchase orders directly with SAP, Microsoft Dynamics, NetSuite, Odoo, or bespoke legacy backends."
+   },
+   {
+    "q": "What is the typical development timeline for a custom B2B wholesale portal?",
+    "a": "A custom B2B wholesale ordering portal typically requires 8 to 12 weeks from initial requirements mapping to production rollout, encompassing account pricing logic, ERP connectors, and pilot testing with key distributors."
+   }
+  ],
+  "extra": [
+   "PURPOSE-BUILT ARCHETYPE: ENTERPRISE PARTNER PORTAL & GOVERNANCE",
+   "### Specialized Offerings & Service Framework",
+   "Enterprise Ready • SLA Guaranteed"
+  ],
+  "processTitle": "Our 4-Stage B2B Application Development Framework",
+  "ctaTitle": "Digitize Your Wholesale & Dealer Operations",
+  "ctaText": "Schedule a B2B application architecture session with Sarira IT. Let's eliminate manual order entry errors, streamline distributor ordering, and scale your wholesale revenue."
+ }
+}
