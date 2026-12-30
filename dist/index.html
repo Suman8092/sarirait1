@@ -78,7 +78,7 @@
     <div class="hhero-copy">
       <p class="lbl lbl-l"><i></i>Full-service digital agency in Noida</p>
       <h1 class="h-xl split" data-r aria-label="We design, build, grow and automate digital businesses."><span class="w"><span style="--i:0">We</span></span> <span class="w"><span style="--i:1"><a class="vb" data-z="design" href="services/design.html">design</a>,</span></span> <span class="w"><span style="--i:2"><a class="vb" data-z="build" href="services/develop.html">build</a>,</span></span> <br class="lb"><span class="w"><span style="--i:3"><a class="vb" data-z="grow" href="services/growth.html">grow</a></span></span> <span class="w"><span style="--i:4">and</span></span> <span class="w"><span style="--i:5"><a class="vb" data-z="auto" href="services/systems.html">automate</a></span></span> <br class="lb"><span class="w"><span style="--i:6">digital</span></span> <span class="w"><span style="--i:7">businesses.</span></span></h1>
-      <p class="lead" data-r style="--d:.35s">Brand identity, websites and apps, performance marketing and custom business software, made by one team so every part of your digital presence works with the rest.</p>
+      <p class="lead" data-r style="--d:.35s"><span class="hero-full">Brand identity, websites and apps, performance marketing and custom business software, made by one team so every part of your digital presence works with the rest.</span><span class="hero-short">One team for branding, websites, apps, marketing and business software.</span></p>
       <div class="actions" data-r style="--d:.45s">
         <a class="btn btn-orange mag" href="services/index.html"><span>Explore services</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a class="btn btn-ghost" href="work/index.html"><span>View projects</span></a>
@@ -276,21 +276,23 @@
 </section>
 
 <section class="p3" id="product-design" aria-labelledby="p3-h" data-s="0">
-  <canvas id="p3-c" role="img" aria-label="A desk globe concept in 3D, shown as a sketch, a finished product, with its box and on its website. Drag to turn it."></canvas>
-  <noscript><img class="p3-still" src="img/product/step-4.webp" alt="Globe concept with its box and website"></noscript>
+  <div class="p3-stage">
+    <canvas id="p3-c" role="img" aria-label="A desk globe concept in 3D, shown as a sketch, a finished product, with its box and on its website. Drag to turn it."></canvas>
+    <noscript><img class="p3-still" src="img/product/step-4.webp" alt="Globe concept with its box and website"></noscript>
+  </div>
   <div class="p3-in">
     <div class="p3-copy" data-r>
       <p class="lbl"><i></i>We also do product design</p>
       <h2 class="h2 split" id="p3-h"><span class="w"><span style="--i:0">From</span></span> <span class="w"><span style="--i:1">a</span></span> <span class="w"><span style="--i:2">rough</span></span> <span class="w"><span style="--i:3">sketch</span></span> <br class="lb"><span class="w"><span style="--i:4">to</span></span> <span class="w"><span style="--i:5">a</span></span> <span class="w"><span style="--i:6">finished</span></span> <span class="w"><span style="--i:7">product</span></span></h2>
       <p class="lead">You bring the idea. We design the product, its packaging and its website.</p>
-      <a class="btn btn-orange mag" href="contact.html"><span>Discuss your product</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
+    <a class="btn btn-orange mag p3-cta" href="contact.html"><span>Discuss your product</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     <div class="p3-fin" id="p3-fin" role="group" aria-label="Finish"></div>
     <div class="p3-steps" id="p3-steps" role="group" aria-label="Design steps"><button type="button" aria-pressed="true"><i></i>Sketch</button><button type="button" aria-pressed="false"><i></i>Finish</button><button type="button" aria-pressed="false"><i></i>Packaging</button><button type="button" aria-pressed="false"><i></i>Website</button></div>
   </div>
   <script>(function(){var s=document.getElementById('product-design'),p,i,b=[].slice.call(s.querySelectorAll('#p3-steps button')),A=window.SAproduct={steps:b,want:null,pick:null,
 mark:function(n){s.dataset.s=n;b.forEach(function(x,k){x.setAttribute('aria-pressed',k===n)})},
-flat:function(){if(p)return;p=document.createElement('img');p.className='p3-still';p.alt='';s.classList.add('flat');b.forEach(function(x){x.classList.remove('run')});s.insertBefore(p,s.firstChild);A.pick=function(n){A.mark(n);p.src='img/product/step-'+(n+1)+'.webp'};A.pick(A.want===null?3:A.want)}};
+flat:function(){if(p)return;p=document.createElement('img');p.className='p3-still';s.classList.add('flat');b.forEach(function(x){x.classList.remove('run')});s.querySelector('.p3-stage').appendChild(p);A.pick=function(n){A.mark(n);p.alt='Desk globe design: '+b[n].textContent;p.src='img/product/step-'+(n+1)+'.webp'};A.pick(A.want===null?3:A.want)}};
 b.forEach(function(x,k){x.onclick=function(){A.want=k;A.mark(k);if(A.pick)A.pick(k)}});
 function load(){var j=document.createElement('script');j.src='js/product-design.js';j.onerror=A.flat;document.head.appendChild(j);addEventListener('error',function(e){if(!s.classList.contains('ready')&&/product-design/.test(e.filename))A.flat()})}
 if(!window.IntersectionObserver)return load();i=new IntersectionObserver(function(e){if(e[0].isIntersecting){i.disconnect();load()}},{rootMargin:'1500px 0px'});i.observe(s)})()</script>
@@ -421,6 +423,7 @@ if(!window.IntersectionObserver)return load();i=new IntersectionObserver(functio
     </div>
     <ul class="cta-ways" data-r style="--d:.15s">
       <li><a href="tel:+918709901636"><span class="cw-ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><span><small>Call</small>+91 8709901636</span></a></li>
+      <li><a href="https://wa.me/918709901636" target="_blank" rel="noopener"><span class="cw-ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 1-13 8l-5 1 1-5a9 9 0 1 1 17-4Z"/><path d="M8 10h8M8 14h5"/></svg></span><span><small>WhatsApp</small>Chat with us</span></a></li>
       <li><a href="mailto:info@sarirait.com"><span class="cw-ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><small>Email</small>info@sarirait.com</span></a></li>
       <li><span><span class="cw-ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span><small>Visit</small>Fairfox EON, Noida Sector 140A</span></span></li>
     </ul>

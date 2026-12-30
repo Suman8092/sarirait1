@@ -60,6 +60,7 @@
   };
   if (burger) {
     burger.addEventListener('click', () => setMenu(burger.getAttribute('aria-expanded') !== 'true'));
+    $('.hd-cta', hd).addEventListener('click', () => setMenu(false));
     mnav.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
     matchMedia('(min-width: 1000px)').addEventListener('change', (e) => { if (e.matches) setMenu(false); });
   }
@@ -519,8 +520,11 @@
       const evt = f.el.tagName === 'SELECT' ? 'change' : 'input';
       f.el.addEventListener(evt, () => { if (f.el.closest('.fld.bad') && f.test(f.el.value.trim())) mark(f, false); });
     });
-    form.addEventListener('submit', (e) => {
+    const send = $('button[type="submit"]', form);
+    form.addEventListener('input', () => { ok.hidden = true; });
+    form.addEventListener('submit', async (e) => {
       e.preventDefault();
+      if (send.disabled) return;
       const missing = [];
       let firstBad = null;
       Object.values(fields).forEach((f) => {
@@ -537,6 +541,32 @@
         return;
       }
       err.hidden = true;
+      ok.hidden = true;
+      if (form.action.startsWith('https://')) {
+        const controller = new AbortController();
+        const timeout = setTimeout(() => controller.abort(), 15000);
+        const label = $('span', send);
+        const original = label.textContent;
+        send.disabled = true;
+        label.textContent = 'Sending…';
+        try {
+          const response = await fetch(form.action, {
+            method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' },
+            signal: controller.signal, credentials: 'omit', redirect: 'error',
+          });
+          if (!response.ok) throw new Error('Enquiry rejected');
+          ok.hidden = false;
+          ok.focus();
+        } catch {
+          err.textContent = 'We couldn’t confirm delivery. Your details are still here. Please retry or contact us by phone or WhatsApp.';
+          err.hidden = false;
+        } finally {
+          clearTimeout(timeout);
+          send.disabled = false;
+          label.textContent = original;
+        }
+        return;
+      }
       const v = (k) => fields[k].el.value.trim();
       const msg = $('#f-msg').value.trim();
       const to = form.getAttribute('action').replace(/^mailto:/, '');

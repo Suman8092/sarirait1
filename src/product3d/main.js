@@ -12,6 +12,9 @@ import earth from '../../assets-src/product3d/earth.webp';import bump from '../.
 const $=i=>document.getElementById(i),sec=$('product-design'),cv=$('p3-c');
 const API=window.SAproduct;
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let dead=false;const fail=()=>{if(dead)return;dead=true;API.flat()};cv.addEventListener('webglcontextlost',e=>{e.preventDefault();fail()});
+// Include renderer creation in the fallback path for phones without WebGL.
+(async()=>{
 const land=feature(topo,topo.objects.land),borders=mesh(topo,topo.objects.countries,(a,b)=>a!==b),coast=mesh(topo,topo.objects.land);
 if(new URLSearchParams(location.search).has('no3d'))throw new Error('3D switched off');
 const re=new T.WebGLRenderer({canvas:cv,antialias:true,alpha:true});re.localClippingEnabled=true;re.toneMapping=T.ACESFilmicToneMapping;re.toneMappingExposure=1.02;
@@ -28,8 +31,6 @@ const blob=tex(canvas(256,256,(x)=>{const g=x.createRadialGradient(128,128,0,128
 const shadow=(w,d)=>{const m=new T.Mesh(new T.PlaneGeometry(w,d),new T.MeshBasicMaterial({map:blob,transparent:true,depthWrite:false,toneMapped:false}));m.rotation.x=-Math.PI/2;m.position.y=.004;m.renderOrder=-1;return m};
 /* clip planes: finished part grows upwards, drawing stays above it */
 const up=new T.Plane(new T.Vector3(0,1,0),0),dn=new T.Plane(new T.Vector3(0,-1,0),0);
-let dead=false;const fail=()=>{if(dead)return;dead=true;API.flat()};cv.addEventListener('webglcontextlost',e=>{e.preventDefault();fail()});
-(async()=>{
 await Promise.all([document.fonts.load('600 60px Sora'),document.fonts.load('500 30px "DM Sans"')]).catch(()=>{});
 const [ei,bi]=await Promise.all([img(earth),img(bump)]);
 const bt=tex(bi,false);
@@ -74,8 +75,15 @@ const wide=()=>({g:[[0,0,1.12],[0,0,1.12],[-1.28,0,1],[-2.12,.35,.44]],b:[[4.6,0
 const phone=()=>({g:[[0,0,1.14],[0,0,1.14],[-1.08,0,1],[-1.72,.35,.42]],b:[[4.6,0,.9],[4.6,0,.9],[1.12,0,.84],[1.66,.35,.42]],l:[[0,-7,.7],[0,-7,.7],[0,-7,.7],[0,-1.4,.92]]});
 let PO=wide();
 /* layout */
-let W=0,H=0,mob=false,vis=false;const size=()=>{const w=sec.clientWidth,h=sec.clientHeight;if(w===W&&h===H)return;W=w;H=h;mob=w<=900;PO=mob?phone():wide();re.setPixelRatio(Math.min(2,devicePixelRatio||1));re.setSize(w,h,false);cam.aspect=w/h;const d=7.7;cam.position.set(0,1.95,d);cam.lookAt(0,1.35,0);cam.updateProjectionMatrix();const vh=2*d*Math.tan(13*Math.PI/180),vw=vh*w/h;
- if(mob){const s=Math.min(vw/4.7,.8);root.scale.setScalar(s);root.position.set(0,vh*-.195+1.35,0)}else{const u=h/vh,q=document.querySelector('.p3-copy'),l=q.getBoundingClientRect().right-sec.getBoundingClientRect().left+18,r=Math.min(w-24,w/2+850),s=Math.min(.95,(r-l)/u/5.35),cx=(l+r)/2;root.scale.setScalar(s);root.position.set((cx-w/2)/u,.37,0);/* single globe sits midway between the text and the finish buttons */const e=fb.getBoundingClientRect().left-sec.getBoundingClientRect().left-14,k=Math.min(1.4,2.56/2.62/s,(e-l)/u/2.1/s),x=((l+e)/2-cx)/u/s;PO.g[0]=[x,0,k];PO.g[1]=[x,0,k]}};
+let W=0,H=0,mob=false,vis=false;const size=()=>{const w=cv.clientWidth,h=cv.clientHeight;
+ if(!w||!h||(w===W&&h===H))return;
+ W=w;H=h;mob=getComputedStyle(cv.parentElement).position==='relative';PO=mob?phone():wide();re.setPixelRatio(Math.min(2,devicePixelRatio||1));re.setSize(w,h,false);cam.aspect=w/h;const d=7.7;cam.position.set(0,1.95,d);cam.lookAt(0,1.35,0);cam.updateProjectionMatrix();const vh=2*d*Math.tan(13*Math.PI/180),vw=vh*w/h;
+ if(mob){
+   // Fit the full set (globe, box and laptop) inside the dedicated canvas row.
+   const s=Math.min(vw/4.95,vh/3.5);
+   root.scale.setScalar(s);
+   root.position.set(0,1.35-1.36*s,0);
+ }else{const u=h/vh,q=document.querySelector('.p3-copy'),l=q.getBoundingClientRect().right-sec.getBoundingClientRect().left+18,r=Math.min(w-24,w/2+850),s=Math.min(.95,(r-l)/u/5.35),cx=(l+r)/2;root.scale.setScalar(s);root.position.set((cx-w/2)/u,.37,0);/* single globe sits midway between the text and the finish buttons */const e=fb.getBoundingClientRect().left-sec.getBoundingClientRect().left-14,k=Math.min(1.4,2.56/2.62/s,(e-l)/u/2.1/s),x=((l+e)/2-cx)/u/s;PO.g[0]=[x,0,k];PO.g[1]=[x,0,k]}};
 const cur={g:[...PO.g[0]],b:[...PO.b[0]],l:[...PO.l[0]],bo:0,lo:0,lid:1,fill:0,draw:0};
 let born=0,step=0,run=0,fin=0,t0=0,off=0,auto=false;
 const ease=(u)=>u<0?0:u>1?1:u<.5?4*u*u*u:1-(-2*u+2)**3/2;
@@ -93,5 +101,5 @@ const frame=n=>{if(dead)return;requestAnimationFrame(frame);if(!vis&&W)return;si
  L1.geometry.setDrawRange(0,Math.floor(L1.geometry.attributes.position.count*Math.min(1,cur.draw*1.6)/2)*2);L2.geometry.setDrawRange(0,Math.floor(L2.geometry.attributes.position.count*Math.max(0,cur.draw*1.7-.7)/2)*2);gs.material.opacity=mix(.25,1,cur.fill);
  re.render(sc,cam)};
 let dx=null;cv.onpointerdown=e=>{dx=e.clientX;cv.setPointerCapture(e.pointerId)};cv.onpointermove=e=>{if(dx!==null){off+=(e.clientX-dx)*.007;dx=e.clientX}};cv.onpointerup=cv.onpointercancel=()=>dx=null;
-W=0;size();new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(e[0].intersectionRatio>.45&&!seen){seen=true;born=performance.now();go(still?3:0,!still)}},{threshold:[0,.45]}).observe(sec);requestAnimationFrame(frame);sec.classList.add('ready');API.pick=pick;if(API.want!==null)pick(API.want);
+W=0;size();new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(e[0].intersectionRatio>=.45&&!seen){seen=true;born=performance.now();go(still?3:0,!still)}},{threshold:[0,.45]}).observe(cv.parentElement);requestAnimationFrame(frame);sec.classList.add('ready');API.pick=pick;if(API.want!==null)pick(API.want);
 })().catch(fail);

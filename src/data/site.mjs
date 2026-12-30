@@ -6,6 +6,7 @@ export const company = {
   legal: 'Sarira Infotech Pvt Ltd',
   phone: '+91 8709901636',
   phoneHref: 'tel:+918709901636',
+  whatsapp: 'https://wa.me/918709901636',
   email: 'info@sarirait.com',
   address: 'Fairfox EON, Noida Sector 140A',
   social: [

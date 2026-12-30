@@ -101,4 +101,6 @@ assets-src/          original images
 
 The form on `contact.html` checks the fields, then opens the visitor's email app with a pre-filled message to info@sarirait.com. Nothing is stored or sent from the website itself.
 
-To receive submissions directly, point the form at a form service (Formspree, Netlify Forms, Basin and similar) or your own endpoint. Change the `action` on `#cform` in `src/views/pages.mjs`, and replace the `mailto:` step at the end of the contact-form section in `public/js/site.js` with a `fetch()` call.
+To enable direct submission, set the build environment variable `ENQUIRY_ENDPOINT` to your public HTTPS form URL and rebuild. The URL is included in the HTML. Never include private keys or credentials. Remove the variable and rebuild to restore the email app flow.
+
+Use a handler that accepts multipart POST fields `name`, `email`, `phone`, `service` and `message`. It must allow requests from your site, validate submissions, handle spam and return a 2xx status only on acceptance, without redirects. The browser sends no cookies. The form keeps the entered details on failure or timeout.

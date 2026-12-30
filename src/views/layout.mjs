@@ -48,7 +48,7 @@ function header(c, active) {
       </div>
       ${list(nav, ([h, l, k]) => `<a class="nav-link${active === k ? ' on' : ''}" href="${u(h)}">${l}</a>`)}
     </nav>
-    <a class="btn btn-orange btn-sm hd-cta" href="${u('contact.html')}"><span>Start a project</span>${icon.arrow}</a>
+    <a class="btn btn-orange btn-sm hd-cta" href="${active === 'contact' ? '#cform' : u('contact.html')}"><span>Start a project</span>${icon.arrow}</a>
     <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span></button>
   </div>
   <div class="mnav" id="mnav" hidden>
@@ -77,6 +77,7 @@ export function cta(c, { title = 'Have a project in mind?', text = 'Tell us abou
     </div>
     <ul class="cta-ways" data-r style="--d:.15s">
       <li><a href="${company.phoneHref}"><span class="cw-ic">${icon.phone}</span><span><small>Call</small>${esc(company.phone)}</span></a></li>
+      <li><a href="${company.whatsapp}" target="_blank" rel="noopener"><span class="cw-ic">${icon.chat}</span><span><small>WhatsApp</small>Chat with us</span></a></li>
       <li><a href="mailto:${company.email}"><span class="cw-ic">${icon.mail}</span><span><small>Email</small>${esc(company.email)}</span></a></li>
       <li><span><span class="cw-ic">${icon.pin}</span><span><small>Visit</small>${esc(company.address)}</span></span></li>
     </ul>

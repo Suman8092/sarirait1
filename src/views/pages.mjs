@@ -111,7 +111,7 @@ const ctaTitles = {
 // work while the scene is loading, and with still pictures if the scene cannot run.
 const productLoader = (u) => `(function(){var s=document.getElementById('product-design'),p,i,b=[].slice.call(s.querySelectorAll('#p3-steps button')),A=window.SAproduct={steps:b,want:null,pick:null,
 mark:function(n){s.dataset.s=n;b.forEach(function(x,k){x.setAttribute('aria-pressed',k===n)})},
-flat:function(){if(p)return;p=document.createElement('img');p.className='p3-still';p.alt='';s.classList.add('flat');b.forEach(function(x){x.classList.remove('run')});s.insertBefore(p,s.firstChild);A.pick=function(n){A.mark(n);p.src='${u('img/product/step-')}'+(n+1)+'.webp'};A.pick(A.want===null?3:A.want)}};
+flat:function(){if(p)return;p=document.createElement('img');p.className='p3-still';s.classList.add('flat');b.forEach(function(x){x.classList.remove('run')});s.querySelector('.p3-stage').appendChild(p);A.pick=function(n){A.mark(n);p.alt='Desk globe design: '+b[n].textContent;p.src='${u('img/product/step-')}'+(n+1)+'.webp'};A.pick(A.want===null?3:A.want)}};
 b.forEach(function(x,k){x.onclick=function(){A.want=k;A.mark(k);if(A.pick)A.pick(k)}});
 function load(){var j=document.createElement('script');j.src='${u('js/product-design.js')}';j.onerror=A.flat;document.head.appendChild(j);addEventListener('error',function(e){if(!s.classList.contains('ready')&&/product-design/.test(e.filename))A.flat()})}
 if(!window.IntersectionObserver)return load();i=new IntersectionObserver(function(e){if(e[0].isIntersecting){i.disconnect();load()}},{rootMargin:'1500px 0px'});i.observe(s)})()`;
@@ -132,7 +132,7 @@ export function home(c) {
     <div class="hhero-copy">
       ${lbl('Full-service digital agency in Noida', true)}
       <h1 class="h-xl split" data-r aria-label="We design, build, grow and automate digital businesses.">${title}</h1>
-      <p class="lead" data-r style="--d:.35s">Brand identity, websites and apps, performance marketing and custom business software, made by one team so every part of your digital presence works with the rest.</p>
+      <p class="lead" data-r style="--d:.35s"><span class="hero-full">Brand identity, websites and apps, performance marketing and custom business software, made by one team so every part of your digital presence works with the rest.</span><span class="hero-short">One team for branding, websites, apps, marketing and business software.</span></p>
       <div class="actions" data-r style="--d:.45s">
         <a class="btn btn-orange mag" href="${u('services/index.html')}"><span>Explore services</span>${icon.arrow}</a>
         <a class="btn btn-ghost" href="${u('work/index.html')}"><span>View projects</span></a>
@@ -177,15 +177,17 @@ export function home(c) {
 </section>
 
 <section class="p3" id="product-design" aria-labelledby="p3-h" data-s="0">
-  <canvas id="p3-c" role="img" aria-label="A desk globe concept in 3D, shown as a sketch, a finished product, with its box and on its website. Drag to turn it."></canvas>
-  <noscript><img class="p3-still" src="${u('img/product/step-4.webp')}" alt="Globe concept with its box and website"></noscript>
+  <div class="p3-stage">
+    <canvas id="p3-c" role="img" aria-label="A desk globe concept in 3D, shown as a sketch, a finished product, with its box and on its website. Drag to turn it."></canvas>
+    <noscript><img class="p3-still" src="${u('img/product/step-4.webp')}" alt="Globe concept with its box and website"></noscript>
+  </div>
   <div class="p3-in">
     <div class="p3-copy" data-r>
       <p class="lbl"><i></i>We also do product design</p>
       <h2 class="h2 split" id="p3-h">${words('From a rough sketch|to a finished product')}</h2>
       <p class="lead">You bring the idea. We design the product, its packaging and its website.</p>
-      <a class="btn btn-orange mag" href="${u('contact.html')}"><span>Discuss your product</span>${icon.arrow}</a>
     </div>
+    <a class="btn btn-orange mag p3-cta" href="${u('contact.html')}"><span>Discuss your product</span>${icon.arrow}</a>
     <div class="p3-fin" id="p3-fin" role="group" aria-label="Finish"></div>
     <div class="p3-steps" id="p3-steps" role="group" aria-label="Design steps">${list(['Sketch', 'Finish', 'Packaging', 'Website'], (t, i) => `<button type="button" aria-pressed="${i === 0}"><i></i>${t}</button>`)}</div>
   </div>
@@ -489,7 +491,10 @@ ${phero(c, {
     </div>
     <ul class="wall" data-wall>
       ${list(wall, (p, i) => `<li class="tile${i % 7 === 0 ? ' big' : ''}" data-cats="${p.cats.join(' ')}" style="--k:${i % 12}">
-        <img src="${u(i % 7 === 0 ? p.img : p.thumb)}" alt="${esc(p.name)} logo" width="${i % 7 === 0 ? 900 : 420}" height="${i % 7 === 0 ? 636 : 297}" loading="lazy" decoding="async">
+        <picture>
+          <source media="(max-width: 699px)" srcset="${u(p.mark)}">
+          <img src="${u(i % 7 === 0 ? p.img : p.thumb)}" alt="${esc(p.name)} logo" width="${i % 7 === 0 ? 900 : 420}" height="${i % 7 === 0 ? 636 : 297}" loading="lazy" decoding="async">
+        </picture>
         <div class="tile-info"><b>${esc(p.name)}</b><span>${esc(p.catLabels.join(' · '))}</span>${p.url ? `<a href="${p.url}" target="_blank" rel="noopener">Visit site ${icon.arrowUp}</a>` : ''}</div>
       </li>`)}
     </ul>
@@ -607,6 +612,8 @@ ${cta(c)}`;
 /* ---------------------------------------------------------------- CONTACT */
 export function contactPage(c) {
   const { u } = c;
+  const endpoint = process.env.ENQUIRY_ENDPOINT?.trim();
+  if (endpoint && new URL(endpoint).protocol !== 'https:') throw new Error('ENQUIRY_ENDPOINT must use HTTPS');
   const body = `
 <section class="ct-hero" aria-labelledby="ct-h">
   <div class="wrap ct-in">
@@ -614,22 +621,26 @@ export function contactPage(c) {
       ${crumbs(u, [['Home', 'index.html'], ['Contact']])}
       ${lbl('Contact Sarira iT', true)}
       <h1 class="h1 split" id="ct-h" data-r aria-label="Tell us what you want to build">${words('Tell us what|you want to build')}</h1>
-      <p class="lead" data-r style="--d:.15s">Share your digital goals and requirements. Our design and engineering team will reach out with a tailored strategy.</p>
+      <p class="lead" data-r style="--d:.15s">Tell us about your project and we’ll suggest the next steps.</p>
+      <div class="actions ct-actions">
+        <a class="btn btn-orange" href="#cform">Enquiry form ${icon.arrow}</a>
+        <a class="btn btn-ghost" href="${company.whatsapp}" target="_blank" rel="noopener">${icon.chat} WhatsApp</a>
+      </div>
       <ul class="cways" data-r style="--d:.25s">
         <li><a href="${company.phoneHref}"><span class="cw-ic">${icon.phone}</span><span><small>Call us</small>${esc(company.phone)}</span></a></li>
         <li><a href="mailto:${company.email}"><span class="cw-ic">${icon.mail}</span><span><small>Email us</small>${esc(company.email)}</span></a></li>
         <li><span><span class="cw-ic">${icon.pin}</span><span><small>Office</small>${esc(company.address)}</span></span></li>
       </ul>
-      <div class="nexts" data-r style="--d:.35s">
+    </div>
+    <div class="nexts" data-r style="--d:.35s">
         <p class="mini-h">What happens next</p>
         <ol>
           <li><span>01</span><div><b>We review your brief</b><p>A consultant reads your goals and requirements.</p></div></li>
           <li><span>02</span><div><b>We get in touch</b><p>We discuss scope, priorities and timeline with you.</p></div></li>
           <li><span>03</span><div><b>You receive a tailored plan</b><p>A clear proposal with milestones and an estimate.</p></div></li>
         </ol>
-      </div>
     </div>
-    <form class="cform" id="cform" action="mailto:${company.email}" method="post" enctype="text/plain" novalidate data-r style="--d:.15s">
+    <form class="cform" id="cform" action="${esc(endpoint || 'mailto:' + company.email)}" method="post" enctype="${endpoint ? 'multipart/form-data' : 'text/plain'}" novalidate data-r style="--d:.15s">
       <h2 class="h3" id="form-h">Let’s discuss your project</h2>
       <p class="f-intro">Fields marked * are required. It takes about a minute.</p>
       <div class="frow">
@@ -647,10 +658,12 @@ export function contactPage(c) {
       <label class="fld"><span>Project details</span><textarea id="f-msg" name="message" rows="5" placeholder="What are you trying to achieve? Any timeline or budget in mind?"></textarea></label>
       <p class="f-err" id="f-err" role="alert" hidden></p>
       <div class="f-send">
-        <button class="btn btn-orange mag" type="submit"><span>Send request</span>${icon.arrow}</button>
-        <p class="f-note">Your information stays private. No spam.</p>
+        <button class="btn btn-orange mag" type="submit"><span>${endpoint ? 'Send request' : 'Open email app'}</span>${icon.arrow}</button>
+        <p class="f-note">${endpoint ? 'We’ll use your details to respond to this enquiry.' : 'Review the draft and tap Send in your email app.'}</p>
       </div>
-      <div class="f-ok" id="f-ok" hidden tabindex="-1">${icon.check}<div><h3>Your message is ready</h3><p>Your email app has opened with your request addressed to ${esc(company.email)}. Press send there, and a Sarira iT consultant will review your enquiry and contact you shortly.</p></div></div>
+      <div class="f-ok" id="f-ok" hidden tabindex="-1">${icon.check}<div>${endpoint
+        ? '<h3>Request sent</h3><p>Thanks for sharing your project. Our team will be in touch.</p>'
+        : `<h3>Your draft is ready</h3><p>Tap Send in your email app. If it didn’t open, email us at <a href="mailto:${company.email}">${esc(company.email)}</a>.</p>`}</div></div>
     </form>
   </div>
 </section>
