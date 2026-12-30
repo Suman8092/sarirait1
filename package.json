@@ -7,10 +7,16 @@
   "scripts": {
     "build": "node src/build.mjs",
     "images": "node src/tools/images.mjs",
+    "product3d": "node src/tools/product3d.mjs",
     "serve": "node src/tools/serve.mjs",
     "dev": "node src/build.mjs && node src/tools/serve.mjs"
   },
   "devDependencies": {
-    "sharp": "^0.34.2"
+    "d3-geo": "^3.1.1",
+    "esbuild": "^0.25.12",
+    "sharp": "^0.34.2",
+    "three": "^0.170.0",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
   }
 }

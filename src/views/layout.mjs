@@ -14,12 +14,16 @@ export const ctx = (path) => {
 export const groupHref = (k) => `services/${k}.html`;
 export const serviceHref = (s) => `services/${s}.html`;
 
-function megaMenu(u) {
+// The product design section lives on the homepage.
+const productLink = (c) => (c.path === 'index.html' ? '#product-design' : c.u('index.html#product-design'));
+
+function megaMenu(c) {
+  const { u } = c;
   return `<div class="mega" id="mega" role="region" aria-label="Services">
     <div class="mega-in">
       ${list(groups, (g) => `<div class="mega-col" style="--gc:${g.color}${g.key === 'design' ? ';--ia:var(--g2)' : ''}">
         <a class="mega-head" href="${u(groupHref(g.key))}">${groupIcon(g.key)}<span><b>${esc(g.name)}</b><small>${esc(g.label)}</small></span></a>
-        <ul>${list(servicesIn(g.key), (s) => `<li><a href="${u(serviceHref(s.slug))}">${ico(serviceIcons[s.slug], 'ico-sm')}<span>${esc(g.key === 'design' && s.slug === 'website-design' ? 'Website & UI/UX Design' : s.short)}</span></a></li>`)}</ul>
+        <ul>${list(servicesIn(g.key), (s) => `<li><a href="${u(serviceHref(s.slug))}">${ico(serviceIcons[s.slug], 'ico-sm')}<span>${esc(g.key === 'design' && s.slug === 'website-design' ? 'Website & UI/UX Design' : s.short)}</span></a></li>`)}${g.key === 'design' ? `<li><a href="${productLink(c)}">${ico(serviceIcons['packaging-product-design'], 'ico-sm')}<span>Product Design<em class="new-tag">New</em></span></a></li>` : ''}</ul>
       </div>`)}
       <a class="mega-all" href="${u('services/index.html')}"><span>See how all 18 services connect</span>${icon.arrow}</a>
     </div>
@@ -40,7 +44,7 @@ function header(c, active) {
       <div class="nav-item has-mega">
         <a class="nav-link${active === 'services' ? ' on' : ''}" href="${u('services/index.html')}">Services</a>
         <button class="mega-btn" aria-expanded="false" aria-controls="mega" aria-label="Show services menu">${icon.chevron}</button>
-        ${megaMenu(u)}
+        ${megaMenu(c)}
       </div>
       ${list(nav, ([h, l, k]) => `<a class="nav-link${active === k ? ' on' : ''}" href="${u(h)}">${l}</a>`)}
     </nav>
@@ -51,7 +55,7 @@ function header(c, active) {
     <nav class="mnav-in" aria-label="Mobile">
       <a class="mnav-big" href="${u('index.html')}">Home</a>
       ${list(groups, (g) => `<details class="mnav-g" style="--gc:${g.color}"><summary>${groupIcon(g.key)}<span>${esc(g.name)}<small>${esc(g.label)}</small></span>${icon.plus}</summary>
-        <ul><li><a href="${u(groupHref(g.key))}">Overview</a></li>${list(servicesIn(g.key), (s) => `<li><a href="${u(serviceHref(s.slug))}">${esc(s.short)}</a></li>`)}</ul></details>`)}
+        <ul><li><a href="${u(groupHref(g.key))}">Overview</a></li>${list(servicesIn(g.key), (s) => `<li><a href="${u(serviceHref(s.slug))}">${esc(s.short)}</a></li>`)}${g.key === 'design' ? `<li><a href="${productLink(c)}">Product Design<em class="new-tag">New</em></a></li>` : ''}</ul></details>`)}
       <a class="mnav-big" href="${u('services/index.html')}">All services</a>
       <a class="mnav-big" href="${u('work/index.html')}">Work</a>
       <a class="mnav-big" href="${u('about.html')}">About</a>
@@ -100,6 +104,10 @@ function footer(c) {
 </footer>`;
 }
 
+// The header logo animates when a visitor arrives (or reloads), not on every click between pages.
+// If the script never arrives, the plain logo comes back after 3 seconds.
+const introGate = `(function(r){var n=(performance.getEntriesByType('navigation')[0]||{}).type;if(matchMedia('(prefers-reduced-motion: reduce)').matches||n==='back_forward'||(n!=='reload'&&(r.classList.contains('arrive')||document.referrer.indexOf(location.origin+'/')===0)))return;r.classList.add('intro');setTimeout(function(){if(!window.SAintro)r.classList.remove('intro')},3000)})(document.documentElement)`;
+
 export function page(c, { title, desc, active = '', body, bodyClass = '', image = 'img/cases/admitworks-og.jpg', jsonld = '', accent = '' }) {
   const { u, path } = c;
   const canonical = `${SITE_URL}/${path.replace(/index\.html$/, '')}`;
@@ -122,7 +130,9 @@ export function page(c, { title, desc, active = '', body, bodyClass = '', image 
 <link rel="preload" href="${u('fonts/dmsans.woff2')}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${u('css/site.css')}">
 <script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.SA)document.documentElement.classList.remove('js')},3000);try{if(sessionStorage.getItem('sa-nav'))document.documentElement.classList.add('arrive')}catch(e){}</script>
+<script>${introGate}</script>
 <script src="${u('js/site.js')}" defer></script>
+<script src="${u('js/logo-intro.js')}" defer></script>
 ${jsonld}
 </head>
 <body class="${bodyClass}"${accent ? ` style="--acc:${accent}${accent === 'var(--g1)' ? ';--ia:var(--g2)' : ''}"` : ''}>

@@ -21,6 +21,7 @@ export const projects = raw.map((p) => ({
   url: p.href || '',
   img: `img/work/${slug(p.name)}.webp`,
   thumb: `img/work/${slug(p.name)}-sm.webp`,
+  mark: `img/brands/${slug(p.name)}.webp`, // homepage brand strip
 }));
 
 export const cases = [

@@ -5,7 +5,7 @@ A static, multi-page website for Sarira Infotech Pvt Ltd. The pages are generate
 ## Requirements
 
 - Node.js 20 or newer (built and tested on Node 22)
-- `npm install` once. This only installs `sharp`, which is used to optimise images during development and is never shipped to visitors.
+- `npm install` once. This installs development tools only: `sharp` for images, and `three`, `esbuild` and map data for the homepage 3D scene.
 
 ## Commands
 
@@ -15,6 +15,7 @@ A static, multi-page website for Sarira Infotech Pvt Ltd. The pages are generate
 | `npm run serve` | Serves `dist/` at http://localhost:4173 |
 | `npm run dev` | Build, then serve |
 | `npm run images` | Re-creates the optimised images in `public/img/` from the originals in `assets-src/` |
+| `npm run product3d` | Re-bundles the homepage 3D scene after editing `src/product3d/main.js` |
 
 `dist/` also works when opened straight from disk, because every link is relative.
 
@@ -51,6 +52,14 @@ The original logo is `assets-src/brand/logo-original.png`. Running `node src/too
 - the header logo (`img/brand/logo.webp`)
 - the white version for the footer (`logo-light.webp`)
 - the favicons
+
+The header logo animates once when a visitor arrives or reloads, and stays still while they click between pages. The motion is in `public/js/logo-intro.js`; raise `DURATION` to slow it down.
+
+The brand strip on the homepage uses transparent logos in `public/img/brands/`, made from `assets-src/portfolio/`. Run `node src/tools/images.mjs strip` (or `npm run images`) after adding or changing a logo.
+
+### Product design section
+
+The homepage section "From a rough sketch to a finished product" (`#product-design`, also in the menu) is a 3D scene. Its source is `src/product3d/main.js`, bundled into `public/js/product-design.js`, which loads only when a visitor scrolls near it. If 3D is not available, the four steps show still pictures from `public/img/product/`. Add `?no3d` to the address to see that version. The "little world" brand is a sample concept.
 
 The site colours come from the logo and are defined at the top of `public/css/site.css`:
 

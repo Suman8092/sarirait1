@@ -37,6 +37,16 @@
   if (megaBtn) {
     megaBtn.addEventListener('click', (e) => { e.stopPropagation(); setMega(!mega.classList.contains('open')); });
     d.addEventListener('click', (e) => { if (!mega.contains(e.target)) setMega(false); });
+    // A link to a section of this page: close the menu even though the pointer is still over it.
+    mega.addEventListener('click', (e) => {
+      const a = e.target.closest('.mega a[href^="#"]');
+      if (!a) return;
+      setMega(false);
+      a.blur();
+      mega.classList.add('shut');
+      hd.classList.add('hide');
+    });
+    mega.addEventListener('mouseleave', () => mega.classList.remove('shut'));
     mega.addEventListener('focusout', (e) => { if (!mega.contains(e.relatedTarget)) setMega(false); });
   }
 

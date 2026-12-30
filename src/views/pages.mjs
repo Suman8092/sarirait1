@@ -107,6 +107,15 @@ const ctaTitles = {
 };
 
 /* ---------------------------------------------------------------- HOME */
+// Loads the 3D product scene when the section is near. The step buttons belong to this script, so they
+// work while the scene is loading, and with still pictures if the scene cannot run.
+const productLoader = (u) => `(function(){var s=document.getElementById('product-design'),p,i,b=[].slice.call(s.querySelectorAll('#p3-steps button')),A=window.SAproduct={steps:b,want:null,pick:null,
+mark:function(n){s.dataset.s=n;b.forEach(function(x,k){x.setAttribute('aria-pressed',k===n)})},
+flat:function(){if(p)return;p=document.createElement('img');p.className='p3-still';p.alt='';s.classList.add('flat');b.forEach(function(x){x.classList.remove('run')});s.insertBefore(p,s.firstChild);A.pick=function(n){A.mark(n);p.src='${u('img/product/step-')}'+(n+1)+'.webp'};A.pick(A.want===null?3:A.want)}};
+b.forEach(function(x,k){x.onclick=function(){A.want=k;A.mark(k);if(A.pick)A.pick(k)}});
+function load(){var j=document.createElement('script');j.src='${u('js/product-design.js')}';j.onerror=A.flat;document.head.appendChild(j);addEventListener('error',function(e){if(!s.classList.contains('ready')&&/product-design/.test(e.filename))A.flat()})}
+if(!window.IntersectionObserver)return load();i=new IntersectionObserver(function(e){if(e[0].isIntersecting){i.disconnect();load()}},{rootMargin:'1500px 0px'});i.observe(s)})()`;
+
 export function home(c) {
   const { u } = c;
   const zone = { design: 'design', build: 'build', grow: 'grow', automate: 'auto' };
@@ -142,7 +151,7 @@ export function home(c) {
 </section>
 
 <section class="marq" aria-label="Brands we have worked with">
-  <div class="marq-track"><div class="marq-row">${[0, 1].map((k) => `<span${k ? ' aria-hidden="true"' : ''}>${list(projects, (p) => `<b>${esc(p.name)}</b><i></i>`)}</span>`).join('')}</div></div>
+  <div class="marq-track"><div class="marq-row">${[0, 1].map((k) => `<span${k ? ' aria-hidden="true"' : ''}>${list(projects, (p) => `<img src="${u(p.mark)}" alt="${k ? '' : esc(p.name)}" width="156" height="72" decoding="async">`)}</span>`).join('')}</div></div>
 </section>
 
 <section class="band white" aria-labelledby="what-h">
@@ -165,6 +174,22 @@ export function home(c) {
       </div>
     </div>
   </div>
+</section>
+
+<section class="p3" id="product-design" aria-labelledby="p3-h" data-s="0">
+  <canvas id="p3-c" role="img" aria-label="A desk globe concept in 3D, shown as a sketch, a finished product, with its box and on its website. Drag to turn it."></canvas>
+  <noscript><img class="p3-still" src="${u('img/product/step-4.webp')}" alt="Globe concept with its box and website"></noscript>
+  <div class="p3-in">
+    <div class="p3-copy" data-r>
+      <p class="lbl"><i></i>We also do product design</p>
+      <h2 class="h2 split" id="p3-h">${words('From a rough sketch|to a finished product')}</h2>
+      <p class="lead">You bring the idea. We design the product, its packaging and its website.</p>
+      <a class="btn btn-orange mag" href="${u('contact.html')}"><span>Discuss your product</span>${icon.arrow}</a>
+    </div>
+    <div class="p3-fin" id="p3-fin" role="group" aria-label="Finish"></div>
+    <div class="p3-steps" id="p3-steps" role="group" aria-label="Design steps">${list(['Sketch', 'Finish', 'Packaging', 'Website'], (t, i) => `<button type="button" aria-pressed="${i === 0}"><i></i>${t}</button>`)}</div>
+  </div>
+  <script>${productLoader(u)}</script>
 </section>
 
 <section class="band dark work-band" aria-labelledby="work-h">
