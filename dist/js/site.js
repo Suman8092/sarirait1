@@ -183,6 +183,32 @@
     watch(hero, (vis) => { if (vis) start(); else stop(); });
   }
 
+  // Mobile brand strip: advance one group of three, leaving native swipe and snap intact.
+  const brands = $('.marq-row');
+  if (brands) {
+    const mobile = matchMedia('(max-width: 699px)');
+    let visible = false, held = false, timer;
+    const schedule = () => {
+      clearTimeout(timer);
+      if (!mobile.matches || !visible || held || RM() || d.hidden) return;
+      timer = setTimeout(() => {
+        const width = brands.clientWidth;
+        const next = (Math.round(brands.scrollLeft / width) + 1) * width;
+        brands.scrollLeft = next >= brands.scrollWidth - 1 ? 0 : next;
+        brands.animate?.([{ opacity: .25 }, { opacity: 1 }], { duration: 350 });
+      }, 3500);
+    };
+    brands.addEventListener('scroll', schedule, { passive: true });
+    brands.addEventListener('touchstart', () => { held = true; schedule(); }, { passive: true });
+    const release = () => { held = false; schedule(); };
+    brands.addEventListener('touchend', release);
+    brands.addEventListener('touchcancel', release);
+    mobile.addEventListener('change', schedule);
+    mqRM.addEventListener('change', schedule);
+    d.addEventListener('visibilitychange', schedule);
+    watch(brands, (on) => { visible = on; schedule(); });
+  }
+
   /* ---------------------------------------------------------- tab-style components */
   // Switchboard: tabs advance when their progress bar finishes (CSS animation), so
   // hovering pauses everything for free and reduced motion never auto-advances.
