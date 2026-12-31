@@ -183,30 +183,24 @@
     watch(hero, (vis) => { if (vis) start(); else stop(); });
   }
 
-  // Mobile brand strip: advance one group of three, leaving native swipe and snap intact.
+  // Swipe shifts the running marquee without stopping or restarting its loop.
   const brands = $('.marq-row');
-  if (brands) {
-    const mobile = matchMedia('(max-width: 699px)');
-    let visible = false, held = false, timer;
-    const schedule = () => {
-      clearTimeout(timer);
-      if (!mobile.matches || !visible || held || RM() || d.hidden) return;
-      timer = setTimeout(() => {
-        const width = brands.clientWidth;
-        const next = (Math.round(brands.scrollLeft / width) + 1) * width;
-        brands.scrollLeft = next >= brands.scrollWidth - 1 ? 0 : next;
-        brands.animate?.([{ opacity: .25 }, { opacity: 1 }], { duration: 350 });
-      }, 3500);
-    };
-    brands.addEventListener('scroll', schedule, { passive: true });
-    brands.addEventListener('touchstart', () => { held = true; schedule(); }, { passive: true });
-    const release = () => { held = false; schedule(); };
-    brands.addEventListener('touchend', release);
-    brands.addEventListener('touchcancel', release);
-    mobile.addEventListener('change', schedule);
-    mqRM.addEventListener('change', schedule);
-    d.addEventListener('visibilitychange', schedule);
-    watch(brands, (on) => { visible = on; schedule(); });
+  if (brands?.getAnimations) {
+    let drag;
+    brands.addEventListener('pointerdown', (e) => {
+      if (!e.isPrimary || !matchMedia('(max-width: 699px)').matches || RM()) return;
+      const loop = brands.getAnimations().find((a) => a.animationName === 'marq');
+      if (!loop) return;
+      drag = { x: e.clientX, loop, duration: loop.effect.getTiming().duration, width: brands.offsetWidth / 2 };
+      brands.setPointerCapture(e.pointerId);
+    });
+    brands.addEventListener('pointermove', (e) => {
+      if (!drag || !brands.hasPointerCapture(e.pointerId)) return;
+      const { x, loop, duration, width } = drag;
+      loop.currentTime = (loop.currentTime + (x - e.clientX) * duration / width + duration) % duration;
+      drag.x = e.clientX;
+    });
+    brands.addEventListener('lostpointercapture', () => { drag = null; });
   }
 
   /* ---------------------------------------------------------- tab-style components */

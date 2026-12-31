@@ -364,29 +364,23 @@ body.leaving .curtain { animation: none; transform: none; transition: transform 
 .marq-row { display: flex; width: max-content; animation: marq 90s linear infinite; }
 .marq-row > span { display: flex; align-items: center; }
 .marq img { flex: none; margin: 0 clamp(16px, 1.7vw, 30px); }
-.marq:hover .marq-row { animation-play-state: paused; }
+@media (min-width: 700px) and (hover: hover) {
+  .marq:hover .marq-row { animation-play-state: paused; }
+}
 @keyframes marq { to { transform: translateX(-50%); } }
 @media (max-width: 699px) {
   .marq { padding: 14px 0; }
   .marq-track { -webkit-mask-image: none; mask-image: none; }
-  .marq-row {
-    display: block;
-    width: 100%;
-    animation: none;
-    overflow-x: auto;
-    scrollbar-width: none;
-    scroll-snap-type: x mandatory;
-  }
-  .marq-row::-webkit-scrollbar { display: none; }
-  .marq-row > span[aria-hidden] { display: none; }
+  .marq-track { touch-action: pan-y pinch-zoom; }
   .marq img {
-    flex: 0 0 calc(100% / 3);
+    width: calc(100vw / 3);
+    pointer-events: none;
+    user-select: none;
     margin: 0;
     padding-inline: clamp(7px, 2vw, 14px);
     height: clamp(50px, 14vw, 76px);
     object-fit: contain;
   }
-  .marq img:nth-child(3n + 1) { scroll-snap-align: start; scroll-snap-stop: always; }
 }
 
 /* ---------- service switchboard (home) */
@@ -1008,5 +1002,7 @@ html.js .vlist li.in .vcheck path, html.js .in .vlist li .vcheck path { animatio
   html.js .split .w > span { transform: none; }
   html.js .vlist li .vcheck path { stroke-dashoffset: 0; }
   .marq-track, .logo-marq { overflow-x: auto; }
+  .marq-track { touch-action: auto; }
+  .marq-row > span[aria-hidden] { display: none; }
   .curtain { display: none; }
 }
